@@ -1,11 +1,11 @@
 {
   "version": 3,
   "scope": "us",
-  "date": "2026-12-15",
-  "generated_at": "2026-12-17T02:09:02.016Z",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-18T01:20:02.312Z",
   "market": {
     "regime": "weak",
-    "breadth": 17
+    "breadth": 22
   },
   "filter": {
     "minAmountEok": 100,
@@ -17,57 +17,63 @@
   "themeFocus": null,
   "themeFlow": [
     {
-      "sector": "필수소비재",
-      "heat": 14.5,
-      "prior": 6.6,
+      "sector": "IT/기술",
+      "heat": 23,
+      "prior": 12.6,
+      "stage": "주도"
+    },
+    {
+      "sector": "커뮤니케이션",
+      "heat": 18.1,
+      "prior": 15.2,
+      "stage": "주도"
+    },
+    {
+      "sector": "헬스케어",
+      "heat": 15.7,
+      "prior": 11.6,
       "stage": "주도"
     },
     {
       "sector": "소비재(임의)",
-      "heat": 14,
-      "prior": 22.6,
+      "heat": 14.5,
+      "prior": 18.6,
       "stage": "둔화"
-    },
-    {
-      "sector": "헬스케어",
-      "heat": 13,
-      "prior": 11.4,
-      "stage": "둔화"
-    },
-    {
-      "sector": "커뮤니케이션",
-      "heat": 10.2,
-      "prior": 18.2,
-      "stage": "둔화"
-    },
-    {
-      "sector": "IT/기술",
-      "heat": 10.2,
-      "prior": 13.2,
-      "stage": "이탈"
-    },
-    {
-      "sector": "유틸리티",
-      "heat": 9.5,
-      "prior": 6,
-      "stage": "강화"
     },
     {
       "sector": "산업재",
-      "heat": 6,
-      "prior": 23,
+      "heat": 13.5,
+      "prior": 19,
       "stage": "이탈"
     },
     {
       "sector": "리츠/부동산",
-      "heat": 4,
-      "prior": 6.2,
+      "heat": 8,
+      "prior": 5.6,
+      "stage": "강화"
+    },
+    {
+      "sector": "필수소비재",
+      "heat": 7.5,
+      "prior": 6.6,
       "stage": "중립"
     },
     {
       "sector": "금융",
       "heat": 3,
-      "prior": 6.6,
+      "prior": 4.4,
+      "stage": "중립"
+    },
+    {
+      "sector": "에너지",
+      "heat": 1,
+      "prior": 1,
+      "stage": "중립"
+    },
+    {
+      "sector": "유틸리티",
+      "heat": 1,
+      "prior": 5.2,
       "stage": "중립"
     },
     {
@@ -75,47 +81,16 @@
       "heat": 0,
       "prior": 4.2,
       "stage": "중립"
-    },
-    {
-      "sector": "에너지",
-      "heat": 0,
-      "prior": 1,
-      "stage": "중립"
     }
   ],
   "focus": [
     {
-      "ticker": "SN",
-      "name": "SharkNinja",
-      "sector": "소비재(임의)",
-      "market": "US",
-      "change": 1.7,
-      "amountEok": 4459,
-      "freshDays": 6,
-      "hits": [
-        "supply",
-        "trend",
-        "steady"
-      ],
-      "reasons": [
-        "매집 프록시 — 20일 CMF +0.31 (고가권 마감 + 거래량 동반)",
-        "상승일 거래량이 하락일의 2.0배",
-        "OBV 상승 추세",
-        "추세 지속 중 조정 → 20일선 지지 반등 (눌림목)"
-      ],
-      "entry": 243.3300018310547,
-      "stop": 240,
-      "stopPct": -1.4,
-      "target": 264,
-      "targetPct": 8.5
-    },
-    {
-      "ticker": "ORCL",
-      "name": "Oracle Corporation",
+      "ticker": "TRMB",
+      "name": "Trimble Inc.",
       "sector": "IT/기술",
       "market": "US",
-      "change": 9.9,
-      "amountEok": 144246,
+      "change": 7.5,
+      "amountEok": 4597,
       "freshDays": 1,
       "hits": [
         "trend",
@@ -127,35 +102,54 @@
         "20일선 위 안착",
         "주체 불분명 폭발 — 수급 확인 필요"
       ],
-      "entry": 108.31999969482422,
-      "stop": 105,
-      "stopPct": -3.1,
-      "target": 125,
+      "entry": 55.47999954223633,
+      "stop": 54,
+      "stopPct": -2.7,
+      "target": 64,
       "targetPct": 15.4
     },
     {
-      "ticker": "PCG",
-      "name": "PG&E Corporation",
-      "sector": "유틸리티",
+      "ticker": "HCA",
+      "name": "HCA Healthcare",
+      "sector": "헬스케어",
       "market": "US",
-      "change": 2.4,
-      "amountEok": 8864,
+      "change": 1.8,
+      "amountEok": 7340,
       "freshDays": 1,
       "hits": [
-        "trend",
-        "steady"
+        "trend"
       ],
       "reasons": [
-        "추세 신호 발생",
+        "역배열→정배열 전환 + 이평선 지지 확인 후 반등",
         "정배열 진입",
-        "5/20 골든크로스",
-        "60일 신고가"
+        "5/20 골든크로스"
       ],
-      "entry": 14.770000457763672,
-      "stop": 14,
-      "stopPct": -5.2,
-      "target": 16,
-      "targetPct": 8.3
+      "entry": 478.9700012207031,
+      "stop": 476,
+      "stopPct": -0.6,
+      "target": 512,
+      "targetPct": 6.9
+    },
+    {
+      "ticker": "MPWR",
+      "name": "Monolithic Power Systems",
+      "sector": "IT/기술",
+      "market": "US",
+      "change": 8,
+      "amountEok": 19818,
+      "freshDays": 1,
+      "hits": [
+        "trend"
+      ],
+      "reasons": [
+        "추세 지속 중 조정 → 20일선 지지 반등 (눌림목)",
+        "정배열 진입"
+      ],
+      "entry": 1382.6600341796875,
+      "stop": 1310,
+      "stopPct": -5.3,
+      "target": 1480,
+      "targetPct": 7
     }
   ],
   "lists": {
@@ -165,143 +159,157 @@
         "name": "SharkNinja",
         "market": "US",
         "sector": "소비재(임의)",
-        "change": 1.7,
-        "amountEok": 4459,
+        "change": -0.3,
+        "amountEok": 4593,
         "reasons": [
-          "매집 프록시 — 20일 CMF +0.31 (고가권 마감 + 거래량 동반)",
+          "매집 프록시 — 20일 CMF +0.34 (고가권 마감 + 거래량 동반)",
           "상승일 거래량이 하락일의 2.0배",
           "OBV 상승 추세"
         ],
         "grade": "A",
         "warn": false,
-        "freshDays": 6
+        "freshDays": 7
       },
       {
-        "ticker": "CASY",
-        "name": "Casey's",
+        "ticker": "DIS",
+        "name": "Walt Disney Company (The)",
         "market": "US",
-        "sector": "필수소비재",
-        "change": 1,
-        "amountEok": 7006,
+        "sector": "커뮤니케이션",
+        "change": -2.7,
+        "amountEok": 38346,
+        "reasons": [
+          "매집 프록시 — 20일 CMF +0.21 (고가권 마감 + 거래량 동반)",
+          "상승일 거래량이 하락일의 1.7배",
+          "OBV 상승 추세"
+        ],
+        "grade": "A",
+        "warn": false,
+        "freshDays": 1
+      },
+      {
+        "ticker": "JCI",
+        "name": "Johnson Controls",
+        "market": "US",
+        "sector": "산업재",
+        "change": 3.5,
+        "amountEok": 7852,
         "reasons": [
           "매집 프록시 — 20일 CMF +0.12 (고가권 마감 + 거래량 동반)",
-          "상승일 거래량이 하락일의 2.5배",
+          "상승일 거래량이 하락일의 1.3배",
+          "OBV 상승 추세",
+          "60일 저가권 — 바닥 매집 추정"
+        ],
+        "grade": "A",
+        "warn": false,
+        "freshDays": 1
+      },
+      {
+        "ticker": "VZ",
+        "name": "Verizon",
+        "market": "US",
+        "sector": "커뮤니케이션",
+        "change": 0.1,
+        "amountEok": 14249,
+        "reasons": [
+          "매집 프록시 — 20일 CMF +0.12 (고가권 마감 + 거래량 동반)",
+          "상승일 거래량이 하락일의 1.2배",
           "OBV 상승 추세"
         ],
         "grade": "B",
         "warn": false,
         "freshDays": 1
-      },
-      {
-        "ticker": "LMT",
-        "name": "Lockheed Martin",
-        "market": "US",
-        "sector": "산업재",
-        "change": -3.6,
-        "amountEok": 10852,
-        "reasons": [
-          "매집 프록시 — 20일 CMF +0.15 (고가권 마감 + 거래량 동반)",
-          "상승일 거래량이 하락일의 1.1배",
-          "OBV 상승 추세"
-        ],
-        "grade": "B",
-        "warn": false,
-        "freshDays": 8
-      },
-      {
-        "ticker": "BIIB",
-        "name": "Biogen",
-        "market": "US",
-        "sector": "헬스케어",
-        "change": -2,
-        "amountEok": 5041,
-        "reasons": [
-          "매집 프록시 — 20일 CMF +0.12 (고가권 마감 + 거래량 동반)",
-          "상승일 거래량이 하락일의 1.3배",
-          "OBV 상승 추세"
-        ],
-        "grade": "B",
-        "warn": false,
-        "freshDays": 4
       },
       {
         "ticker": "TKO",
         "name": "TKO Group Holdings",
         "market": "US",
         "sector": "커뮤니케이션",
-        "change": 0.9,
-        "amountEok": 3573,
+        "change": 0.2,
+        "amountEok": 4254,
         "reasons": [
-          "⚠ 고점권 — 20일 +16% 후, 추격 주의",
-          "매집 프록시 — 20일 CMF +0.27 (고가권 마감 + 거래량 동반)",
-          "상승일 거래량이 하락일의 3.1배",
+          "⚠ 고점권 — 20일 +18% 후, 추격 주의",
+          "매집 프록시 — 20일 CMF +0.29 (고가권 마감 + 거래량 동반)",
+          "상승일 거래량이 하락일의 4.0배",
           "OBV 상승 추세"
         ],
         "grade": "C",
         "warn": true,
-        "freshDays": 3
+        "freshDays": 4
       },
       {
         "ticker": "CSCO",
         "name": "Cisco",
         "market": "US",
         "sector": "IT/기술",
-        "change": -0.5,
-        "amountEok": 48353,
+        "change": 1.4,
+        "amountEok": 47467,
         "reasons": [
-          "⚠ 고점권 — 20일 +25% 후, 추격 주의",
-          "매집 프록시 — 20일 CMF +0.12 (고가권 마감 + 거래량 동반)",
-          "상승일 거래량이 하락일의 2.4배",
+          "⚠ 고점권 — 20일 +26% 후, 추격 주의",
+          "매집 프록시 — 20일 CMF +0.14 (고가권 마감 + 거래량 동반)",
+          "상승일 거래량이 하락일의 2.5배",
           "OBV 상승 추세"
         ],
         "grade": "C",
         "warn": true,
-        "freshDays": 1
+        "freshDays": 2
+      },
+      {
+        "ticker": "BIIB",
+        "name": "Biogen",
+        "market": "US",
+        "sector": "헬스케어",
+        "change": 1.5,
+        "amountEok": 8322,
+        "reasons": [
+          "⚠ 고점권 — 20일 +19% 후, 추격 주의",
+          "매집 프록시 — 20일 CMF +0.13 (고가권 마감 + 거래량 동반)",
+          "상승일 거래량이 하락일의 1.5배",
+          "OBV 상승 추세"
+        ],
+        "grade": "C",
+        "warn": true,
+        "freshDays": 5
       }
     ],
     "trend": [
       {
-        "ticker": "PCG",
-        "name": "PG&E Corporation",
+        "ticker": "HCA",
+        "name": "HCA Healthcare",
         "market": "US",
-        "sector": "유틸리티",
-        "change": 2.4,
-        "amountEok": 8864,
+        "sector": "헬스케어",
+        "change": 1.8,
+        "amountEok": 7340,
         "reasons": [
-          "추세 신호 발생",
+          "역배열→정배열 전환 + 이평선 지지 확인 후 반등",
           "정배열 진입",
-          "5/20 골든크로스",
-          "60일 신고가"
+          "5/20 골든크로스"
         ],
-        "grade": "B",
+        "grade": "A",
         "warn": false,
         "freshDays": 1
       },
       {
-        "ticker": "UAL",
-        "name": "United Airlines Holdings",
+        "ticker": "MPWR",
+        "name": "Monolithic Power Systems",
         "market": "US",
-        "sector": "AI/반도체",
-        "change": -0.7,
-        "amountEok": 4981,
+        "sector": "IT/기술",
+        "change": 8,
+        "amountEok": 19818,
         "reasons": [
-          "역배열 속 20일선 돌파 — 전환 시도, 60일선 확인 필요",
-          "5/10 골든크로스",
-          "5/20 골든크로스",
-          "10/20 골든크로스",
-          "20일선 위 안착"
+          "추세 지속 중 조정 → 20일선 지지 반등 (눌림목)",
+          "정배열 진입"
         ],
-        "grade": "B",
+        "grade": "A",
         "warn": false,
         "freshDays": 1
       },
       {
-        "ticker": "CBOE",
-        "name": "Cboe Global Markets",
+        "ticker": "CCI",
+        "name": "Crown Castle",
         "market": "US",
-        "sector": "금융",
-        "change": 1.7,
-        "amountEok": 4132,
+        "sector": "리츠/부동산",
+        "change": 2.2,
+        "amountEok": 4161,
         "reasons": [
           "추세 지속 중 조정 → 20일선 지지 반등 (눌림목)"
         ],
@@ -310,12 +318,42 @@
         "freshDays": 1
       },
       {
-        "ticker": "SN",
-        "name": "SharkNinja",
+        "ticker": "AMT",
+        "name": "American Tower",
         "market": "US",
-        "sector": "소비재(임의)",
-        "change": 1.7,
-        "amountEok": 4459,
+        "sector": "리츠/부동산",
+        "change": 2.1,
+        "amountEok": 11070,
+        "reasons": [
+          "추세 신호 발생",
+          "BB 수축→상단돌파",
+          "60일 신고가"
+        ],
+        "grade": "B",
+        "warn": false,
+        "freshDays": 1
+      },
+      {
+        "ticker": "HONA",
+        "name": "Honeywell Aerospace",
+        "market": "US",
+        "sector": "산업재",
+        "change": 2.1,
+        "amountEok": 9136,
+        "reasons": [
+          "추세 지속 중 조정 → 20일선 지지 반등 (눌림목)"
+        ],
+        "grade": "A",
+        "warn": false,
+        "freshDays": 1
+      },
+      {
+        "ticker": "VRSN",
+        "name": "Verisign",
+        "market": "US",
+        "sector": "IT/기술",
+        "change": 1.1,
+        "amountEok": 2910,
         "reasons": [
           "추세 지속 중 조정 → 20일선 지지 반등 (눌림목)"
         ],
@@ -328,22 +366,22 @@
         "name": "Dollar General",
         "market": "US",
         "sector": "필수소비재",
-        "change": -1.4,
-        "amountEok": 4591,
+        "change": 0.1,
+        "amountEok": 3462,
         "reasons": [
           "추세 지속 중 조정 → 20일선 지지 반등 (눌림목)"
         ],
         "grade": "A",
         "warn": false,
-        "freshDays": 3
+        "freshDays": 4
       },
       {
-        "ticker": "EQIX",
-        "name": "Equinix",
+        "ticker": "SOLV",
+        "name": "Solventum",
         "market": "US",
-        "sector": "리츠/부동산",
-        "change": 4.3,
-        "amountEok": 8454,
+        "sector": "헬스케어",
+        "change": 0.4,
+        "amountEok": 1048,
         "reasons": [
           "역배열 속 20일선 돌파 — 전환 시도, 60일선 확인 필요",
           "10/20 골든크로스",
@@ -355,27 +393,61 @@
         "freshDays": 1
       },
       {
-        "ticker": "BSX",
-        "name": "Boston Scientific",
+        "ticker": "WST",
+        "name": "West Pharmaceutical Services",
         "market": "US",
         "sector": "헬스케어",
-        "change": 1.1,
-        "amountEok": 9669,
+        "change": 3.8,
+        "amountEok": 3594,
         "reasons": [
-          "추세 신호 발생",
-          "정배열 진입"
+          "역배열 속 20일선 돌파 — 전환 시도, 60일선 확인 필요",
+          "5/10 골든크로스",
+          "MACD 골든크로스",
+          "20일선 위 안착"
         ],
         "grade": "B",
         "warn": false,
         "freshDays": 2
       },
       {
-        "ticker": "ORCL",
-        "name": "Oracle Corporation",
+        "ticker": "MAA",
+        "name": "Mid-America Apartment Communities",
+        "market": "US",
+        "sector": "리츠/부동산",
+        "change": 0.5,
+        "amountEok": 1879,
+        "reasons": [
+          "역배열 속 20일선 돌파 — 전환 시도, 60일선 확인 필요",
+          "5/20 골든크로스",
+          "20일선 위 안착"
+        ],
+        "grade": "B",
+        "warn": false,
+        "freshDays": 1
+      },
+      {
+        "ticker": "PODD",
+        "name": "Insulet Corporation",
+        "market": "US",
+        "sector": "헬스케어",
+        "change": -1.6,
+        "amountEok": 2368,
+        "reasons": [
+          "역배열 속 20일선 돌파 — 전환 시도, 60일선 확인 필요",
+          "5/20 골든크로스",
+          "20일선 위 안착"
+        ],
+        "grade": "B",
+        "warn": false,
+        "freshDays": 1
+      },
+      {
+        "ticker": "CIEN",
+        "name": "Ciena",
         "market": "US",
         "sector": "IT/기술",
-        "change": 9.9,
-        "amountEok": 144246,
+        "change": 13.7,
+        "amountEok": 13208,
         "reasons": [
           "역배열 속 20일선 돌파 — 전환 시도, 60일선 확인 필요",
           "MACD 골든크로스",
@@ -386,12 +458,44 @@
         "freshDays": 1
       },
       {
-        "ticker": "MNST",
-        "name": "Monster Beverage",
+        "ticker": "AMD",
+        "name": "Advanced Micro Devices",
         "market": "US",
-        "sector": "필수소비재",
-        "change": 1.1,
-        "amountEok": 7074,
+        "sector": "IT/기술",
+        "change": 9.3,
+        "amountEok": 184057,
+        "reasons": [
+          "역배열 속 20일선 돌파 — 전환 시도, 60일선 확인 필요",
+          "MACD 골든크로스",
+          "20일선 위 안착"
+        ],
+        "grade": "B",
+        "warn": false,
+        "freshDays": 1
+      },
+      {
+        "ticker": "GEV",
+        "name": "GE Vernova",
+        "market": "US",
+        "sector": "산업재",
+        "change": 8.6,
+        "amountEok": 40494,
+        "reasons": [
+          "역배열 속 20일선 돌파 — 전환 시도, 60일선 확인 필요",
+          "MACD 골든크로스",
+          "20일선 위 안착"
+        ],
+        "grade": "B",
+        "warn": false,
+        "freshDays": 1
+      },
+      {
+        "ticker": "LRCX",
+        "name": "Lam Research",
+        "market": "US",
+        "sector": "IT/기술",
+        "change": 7.9,
+        "amountEok": 35229,
         "reasons": [
           "추세 신호 발생",
           "MACD 골든크로스"
@@ -401,27 +505,44 @@
         "freshDays": 1
       },
       {
-        "ticker": "UNH",
-        "name": "UnitedHealth Group",
+        "ticker": "BE",
+        "name": "Bloom Energy",
         "market": "US",
-        "sector": "헬스케어",
-        "change": -0.6,
-        "amountEok": 22916,
+        "sector": "산업재",
+        "change": 7.8,
+        "amountEok": 31739,
         "reasons": [
-          "추세 신호 발생",
-          "10/20 골든크로스"
+          "역배열 속 20일선 돌파 — 전환 시도, 60일선 확인 필요",
+          "MACD 골든크로스",
+          "20일선 위 안착"
         ],
         "grade": "B",
         "warn": false,
         "freshDays": 1
       },
       {
-        "ticker": "CPT",
-        "name": "Camden Property Trust",
+        "ticker": "TRMB",
+        "name": "Trimble Inc.",
         "market": "US",
-        "sector": "리츠/부동산",
-        "change": -0.7,
-        "amountEok": 1826,
+        "sector": "IT/기술",
+        "change": 7.5,
+        "amountEok": 4597,
+        "reasons": [
+          "역배열 속 20일선 돌파 — 전환 시도, 60일선 확인 필요",
+          "MACD 골든크로스",
+          "20일선 위 안착"
+        ],
+        "grade": "B",
+        "warn": false,
+        "freshDays": 1
+      },
+      {
+        "ticker": "GLW",
+        "name": "Corning Inc.",
+        "market": "US",
+        "sector": "IT/기술",
+        "change": 6.5,
+        "amountEok": 13865,
         "reasons": [
           "추세 신호 발생",
           "MACD 골든크로스"
@@ -431,138 +552,30 @@
         "freshDays": 1
       },
       {
-        "ticker": "VEEV",
-        "name": "Veeva Systems",
-        "market": "US",
-        "sector": "헬스케어",
-        "change": -0.8,
-        "amountEok": 4156,
-        "reasons": [
-          "추세 신호 발생",
-          "10/20 골든크로스"
-        ],
-        "grade": "B",
-        "warn": false,
-        "freshDays": 1
-      },
-      {
-        "ticker": "UHS",
-        "name": "Universal Health Services",
-        "market": "US",
-        "sector": "헬스케어",
-        "change": 1.7,
-        "amountEok": 2069,
-        "reasons": [
-          "추세 신호 발생",
-          "5/10 골든크로스"
-        ],
-        "grade": "B",
-        "warn": false,
-        "freshDays": 1
-      },
-      {
-        "ticker": "WST",
-        "name": "West Pharmaceutical Services",
-        "market": "US",
-        "sector": "헬스케어",
-        "change": 0.6,
-        "amountEok": 3005,
-        "reasons": [
-          "추세 신호 발생",
-          "RSI 과매도 탈출"
-        ],
-        "grade": "B",
-        "warn": false,
-        "freshDays": 1
-      },
-      {
-        "ticker": "AVGO",
-        "name": "Broadcom",
+        "ticker": "KLAC",
+        "name": "KLA Corporation",
         "market": "US",
         "sector": "IT/기술",
-        "change": 0.5,
-        "amountEok": 155348,
+        "change": 6.2,
+        "amountEok": 20274,
         "reasons": [
-          "역배열 속 20일선 돌파 — 전환 시도, 60일선 확인 필요",
-          "5/10 골든크로스",
-          "20일선 위 안착"
+          "추세 신호 발생",
+          "MACD 골든크로스"
         ],
         "grade": "B",
         "warn": false,
-        "freshDays": 3
+        "freshDays": 1
       },
       {
-        "ticker": "MU",
-        "name": "Micron Technology",
+        "ticker": "AMAT",
+        "name": "Applied Materials",
         "market": "US",
         "sector": "IT/기술",
-        "change": 0.5,
-        "amountEok": 425839,
-        "reasons": [
-          "역배열 속 20일선 돌파 — 전환 시도, 60일선 확인 필요",
-          "5/10 골든크로스",
-          "20일선 위 안착"
-        ],
-        "grade": "B",
-        "warn": false,
-        "freshDays": 1
-      },
-      {
-        "ticker": "KEYS",
-        "name": "Keysight Technologies",
-        "market": "US",
-        "sector": "IT/기술",
-        "change": -0.3,
-        "amountEok": 6000,
-        "reasons": [
-          "역배열 속 20일선 돌파 — 전환 시도, 60일선 확인 필요",
-          "5/10 골든크로스",
-          "20일선 위 안착"
-        ],
-        "grade": "B",
-        "warn": false,
-        "freshDays": 1
-      },
-      {
-        "ticker": "CCL",
-        "name": "Carnival Corporation",
-        "market": "US",
-        "sector": "소비재(임의)",
-        "change": -0.4,
-        "amountEok": 6486,
+        "change": 5.1,
+        "amountEok": 33205,
         "reasons": [
           "추세 신호 발생",
-          "5/10 골든크로스"
-        ],
-        "grade": "B",
-        "warn": false,
-        "freshDays": 1
-      },
-      {
-        "ticker": "ETR",
-        "name": "Entergy",
-        "market": "US",
-        "sector": "유틸리티",
-        "change": -0.4,
-        "amountEok": 6421,
-        "reasons": [
-          "추세 신호 발생",
-          "RSI 과매도 탈출"
-        ],
-        "grade": "B",
-        "warn": false,
-        "freshDays": 1
-      },
-      {
-        "ticker": "ADM",
-        "name": "Archer Daniels Midland",
-        "market": "US",
-        "sector": "필수소비재",
-        "change": -0.7,
-        "amountEok": 3284,
-        "reasons": [
-          "추세 신호 발생",
-          "RSI 과매도 탈출"
+          "MACD 골든크로스"
         ],
         "grade": "B",
         "warn": false,
@@ -571,48 +584,216 @@
     ],
     "volume": [
       {
-        "ticker": "ORCL",
-        "name": "Oracle Corporation",
-        "market": "US",
-        "sector": "IT/기술",
-        "change": 9.9,
-        "amountEok": 144246,
-        "reasons": [
-          "주체 불분명 폭발 — 수급 확인 필요",
-          "거래대금 평소 3.1배"
-        ],
-        "grade": "B",
-        "warn": false,
-        "freshDays": 2
-      },
-      {
-        "ticker": "PPL",
-        "name": "PPL Corporation",
-        "market": "US",
-        "sector": "유틸리티",
-        "change": -0.8,
-        "amountEok": 9548,
-        "reasons": [
-          "주체 불분명 폭발 — 수급 확인 필요",
-          "거래대금 평소 2.6배"
-        ],
-        "grade": "B",
-        "warn": false,
-        "freshDays": 2
-      },
-      {
         "ticker": "NDSN",
         "name": "Nordson Corporation",
         "market": "US",
         "sector": "산업재",
-        "change": -1.7,
-        "amountEok": 2982,
+        "change": 2,
+        "amountEok": 3715,
+        "reasons": [
+          "주체 불분명 폭발 — 수급 확인 필요",
+          "거래대금 평소 2.5배"
+        ],
+        "grade": "B",
+        "warn": false,
+        "freshDays": 2
+      },
+      {
+        "ticker": "TRMB",
+        "name": "Trimble Inc.",
+        "market": "US",
+        "sector": "IT/기술",
+        "change": 7.5,
+        "amountEok": 4597,
+        "reasons": [
+          "주체 불분명 폭발 — 수급 확인 필요",
+          "거래대금 평소 2.4배"
+        ],
+        "grade": "B",
+        "warn": false,
+        "freshDays": 1
+      },
+      {
+        "ticker": "FDS",
+        "name": "FactSet",
+        "market": "US",
+        "sector": "금융",
+        "change": 3.8,
+        "amountEok": 3868,
         "reasons": [
           "주체 불분명 폭발 — 수급 확인 필요",
           "거래대금 평소 2.1배"
         ],
         "grade": "B",
         "warn": false,
+        "freshDays": 1
+      },
+      {
+        "ticker": "HAL",
+        "name": "Halliburton",
+        "market": "US",
+        "sector": "에너지",
+        "change": 2.6,
+        "amountEok": 8638,
+        "reasons": [
+          "주체 불분명 폭발 — 수급 확인 필요",
+          "거래대금 평소 2.1배"
+        ],
+        "grade": "B",
+        "warn": false,
+        "freshDays": 1
+      },
+      {
+        "ticker": "WTW",
+        "name": "Willis Towers Watson",
+        "market": "US",
+        "sector": "금융",
+        "change": 1.8,
+        "amountEok": 5729,
+        "reasons": [
+          "주체 불분명 폭발 — 수급 확인 필요",
+          "거래대금 평소 2.1배"
+        ],
+        "grade": "B",
+        "warn": false,
+        "freshDays": 1
+      },
+      {
+        "ticker": "ELV",
+        "name": "Elevance Health",
+        "market": "US",
+        "sector": "헬스케어",
+        "change": 0.4,
+        "amountEok": 16676,
+        "reasons": [
+          "주체 불분명 폭발 — 수급 확인 필요",
+          "거래대금 평소 2배"
+        ],
+        "grade": "B",
+        "warn": false,
+        "freshDays": 1
+      },
+      {
+        "ticker": "NOC",
+        "name": "Northrop Grumman",
+        "market": "US",
+        "sector": "산업재",
+        "change": -2.5,
+        "amountEok": 12890,
+        "reasons": [
+          "주체 불분명 폭발 — 수급 확인 필요",
+          "거래대금 평소 2.3배"
+        ],
+        "grade": "B",
+        "warn": false,
+        "freshDays": 1
+      },
+      {
+        "ticker": "ERIE",
+        "name": "Erie Indemnity",
+        "market": "US",
+        "sector": "금융",
+        "change": -0.8,
+        "amountEok": 1074,
+        "reasons": [
+          "주체 불분명 폭발 — 수급 확인 필요",
+          "거래대금 평소 2.1배"
+        ],
+        "grade": "B",
+        "warn": false,
+        "freshDays": 1
+      },
+      {
+        "ticker": "LEN",
+        "name": "Lennar",
+        "market": "US",
+        "sector": "소비재(임의)",
+        "change": -2.1,
+        "amountEok": 9107,
+        "reasons": [
+          "주체 불분명 폭발 — 수급 확인 필요",
+          "거래대금 평소 2.1배"
+        ],
+        "grade": "B",
+        "warn": false,
+        "freshDays": 1
+      },
+      {
+        "ticker": "PLD",
+        "name": "Prologis",
+        "market": "US",
+        "sector": "리츠/부동산",
+        "change": -1.2,
+        "amountEok": 12569,
+        "reasons": [
+          "주체 불분명 폭발 — 수급 확인 필요",
+          "거래대금 평소 2배"
+        ],
+        "grade": "B",
+        "warn": false,
+        "freshDays": 1
+      },
+      {
+        "ticker": "PCG",
+        "name": "PG&E Corporation",
+        "market": "US",
+        "sector": "유틸리티",
+        "change": -2.3,
+        "amountEok": 10180,
+        "reasons": [
+          "주체 불분명 폭발 — 수급 확인 필요",
+          "거래대금 평소 2배"
+        ],
+        "grade": "B",
+        "warn": false,
+        "freshDays": 1
+      },
+      {
+        "ticker": "JBL",
+        "name": "Jabil",
+        "market": "US",
+        "sector": "IT/기술",
+        "change": 21,
+        "amountEok": 18070,
+        "reasons": [
+          "주체 불분명 폭발 — 수급 확인 필요",
+          "거래대금 평소 4.8배",
+          "⚠ 과열 구간 (RSI 73) — 추격 주의"
+        ],
+        "grade": "C",
+        "warn": true,
+        "freshDays": 1
+      },
+      {
+        "ticker": "FFIV",
+        "name": "F5, Inc.",
+        "market": "US",
+        "sector": "IT/기술",
+        "change": 6.4,
+        "amountEok": 13216,
+        "reasons": [
+          "주체 불분명 폭발 — 수급 확인 필요",
+          "거래대금 평소 2.2배",
+          "⚠ 과열 구간 (RSI 83) — 추격 주의"
+        ],
+        "grade": "C",
+        "warn": true,
+        "freshDays": 1
+      },
+      {
+        "ticker": "SKYD",
+        "name": "Skydance",
+        "market": "US",
+        "sector": "커뮤니케이션",
+        "change": -1.5,
+        "amountEok": 3032,
+        "reasons": [
+          "주체 불분명 폭발 — 수급 확인 필요",
+          "거래대금 평소 2배",
+          "⚠ 과열 구간 (RSI 77) — 추격 주의"
+        ],
+        "grade": "C",
+        "warn": true,
         "freshDays": 1
       }
     ],
@@ -622,73 +803,88 @@
         "name": "SharkNinja",
         "market": "US",
         "sector": "소비재(임의)",
-        "change": 1.7,
-        "amountEok": 4459,
+        "change": -0.3,
+        "amountEok": 4593,
         "grade": "A",
         "warn": false,
         "reasons": [
-          "장기 매집 프록시 — 60일 CMF +0.22 · OBV 상승 지속",
+          "장기 매집 프록시 — 60일 CMF +0.24 · OBV 상승 지속",
           "상승일 거래량 우위 2.0배"
         ],
-        "freshDays": 7
+        "freshDays": 8
+      },
+      {
+        "ticker": "DPZ",
+        "name": "Domino's",
+        "market": "US",
+        "sector": "소비재(임의)",
+        "change": 0.6,
+        "amountEok": 3184,
+        "grade": "A",
+        "warn": false,
+        "reasons": [
+          "장기 매집 프록시 — 60일 CMF +0.20 · OBV 상승 지속",
+          "상승일 거래량 우위 1.4배"
+        ],
+        "freshDays": 1
       },
       {
         "ticker": "TKO",
         "name": "TKO Group Holdings",
         "market": "US",
         "sector": "커뮤니케이션",
-        "change": 0.9,
-        "amountEok": 3573,
+        "change": 0.2,
+        "amountEok": 4254,
         "grade": "A",
         "warn": false,
         "reasons": [
-          "장기 매집 프록시 — 60일 CMF +0.18 · OBV 상승 지속",
-          "상승일 거래량 우위 3.1배"
+          "장기 매집 프록시 — 60일 CMF +0.19 · OBV 상승 지속",
+          "상승일 거래량 우위 4.0배"
         ],
-        "freshDays": 11
-      },
-      {
-        "ticker": "CASY",
-        "name": "Casey's",
-        "market": "US",
-        "sector": "필수소비재",
-        "change": 1,
-        "amountEok": 7006,
-        "grade": "A",
-        "warn": false,
-        "reasons": [
-          "장기 매집 프록시 — 60일 CMF +0.17 · OBV 상승 지속",
-          "상승일 거래량 우위 2.5배"
-        ],
-        "freshDays": 1
+        "freshDays": 12
       },
       {
         "ticker": "DIS",
         "name": "Walt Disney Company (The)",
         "market": "US",
         "sector": "커뮤니케이션",
-        "change": -1.9,
-        "amountEok": 25446,
+        "change": -2.7,
+        "amountEok": 38346,
         "grade": "A",
         "warn": false,
         "reasons": [
-          "장기 매집 프록시 — 60일 CMF +0.15 · OBV 상승 지속",
-          "상승일 거래량 우위 1.8배"
+          "장기 매집 프록시 — 60일 CMF +0.18 · OBV 상승 지속",
+          "상승일 거래량 우위 1.7배"
         ],
-        "freshDays": 11
+        "freshDays": 12
       },
       {
-        "ticker": "PCG",
-        "name": "PG&E Corporation",
+        "ticker": "CASY",
+        "name": "Casey's",
         "market": "US",
-        "sector": "유틸리티",
-        "change": 2.4,
-        "amountEok": 8864,
+        "sector": "필수소비재",
+        "change": -2.2,
+        "amountEok": 5664,
         "grade": "A",
         "warn": false,
         "reasons": [
-          "장기 매집 프록시 — 60일 CMF +0.12 · OBV 상승 지속",
-          "상승일 거래량 우위 1.4배"
+          "장기 매집 프록시 — 60일 CMF +0.14 · OBV 상승 지속",
+          "상승일 거래량 우위 1.9배"
+        ],
+        "freshDays": 2
+      },
+      {
+        "ticker": "MRNA",
+        "name": "Moderna",
+        "market": "US",
+        "sector": "헬스케어",
+        "change": 1,
+        "amountEok": 19293,
+        "grade": "A",
+        "warn": false,
+        "reasons": [
+          "장기 매집 프록시 — 60일 CMF +0.14 · OBV 상승 지속",
+          "상승일 거래량 우위 1.2배"
         ],
         "freshDays": 1
       }
@@ -698,495 +894,132 @@
     {
       "ticker": "CHTR",
       "name": "Charter Communications",
-      "pickedAt": "2026-11-23",
+      "pickedAt": "2026-11-24",
       "list": "supply",
-      "pickClose": 127.91999816894531,
-      "curClose": 173.47000122070312,
-      "ret": 35.6,
-      "tradingDays": 15,
-      "stillListed": false
-    },
-    {
-      "ticker": "AKAM",
-      "name": "Akamai Technologies",
-      "pickedAt": "2026-11-23",
-      "list": "trend",
-      "pickClose": 89.22000122070312,
-      "curClose": 108.93000030517578,
-      "ret": 22.1,
-      "tradingDays": 15,
-      "stillListed": false
-    },
-    {
-      "ticker": "APP",
-      "name": "AppLovin",
-      "pickedAt": "2026-11-23",
-      "list": "supply",
-      "pickClose": 373.9200134277344,
-      "curClose": 432.5400085449219,
-      "ret": 15.7,
+      "pickClose": 135.8699951171875,
+      "curClose": 172.35000610351562,
+      "ret": 26.8,
       "tradingDays": 15,
       "stillListed": false
     },
     {
       "ticker": "BIIB",
       "name": "Biogen",
-      "pickedAt": "2026-11-23",
+      "pickedAt": "2026-11-24",
       "list": "trend",
-      "pickClose": 256.7099914550781,
-      "curClose": 294.3999938964844,
-      "ret": 14.7,
-      "tradingDays": 15,
-      "stillListed": true
-    },
-    {
-      "ticker": "REGN",
-      "name": "Regeneron Pharmaceuticals",
-      "pickedAt": "2026-11-23",
-      "list": "trend",
-      "pickClose": 942.239990234375,
-      "curClose": 1010.4600219726562,
-      "ret": 7.2,
-      "tradingDays": 15,
-      "stillListed": false
-    },
-    {
-      "ticker": "LYV",
-      "name": "Live Nation Entertainment",
-      "pickedAt": "2026-11-23",
-      "list": "trend",
-      "pickClose": 180.8800048828125,
-      "curClose": 193.25999450683594,
-      "ret": 6.8,
-      "tradingDays": 15,
-      "stillListed": false
-    },
-    {
-      "ticker": "CLX",
-      "name": "Clorox",
-      "pickedAt": "2026-11-23",
-      "list": "supply",
-      "pickClose": 104.11000061035156,
-      "curClose": 110.19000244140625,
-      "ret": 5.8,
-      "tradingDays": 15,
-      "stillListed": false
-    },
-    {
-      "ticker": "PCG",
-      "name": "PG&E Corporation",
-      "pickedAt": "2026-11-23",
-      "list": "supply",
-      "pickClose": 14.079999923706055,
-      "curClose": 14.770000457763672,
-      "ret": 4.9,
+      "pickClose": 269.1099853515625,
+      "curClose": 298.8599853515625,
+      "ret": 11.1,
       "tradingDays": 15,
       "stillListed": true
     },
     {
       "ticker": "MOS",
       "name": "Mosaic Company (The)",
-      "pickedAt": "2026-11-23",
+      "pickedAt": "2026-11-24",
       "list": "supply",
-      "pickClose": 20.09000015258789,
-      "curClose": 20.84000015258789,
-      "ret": 3.7,
-      "tradingDays": 15,
-      "stillListed": false
-    },
-    {
-      "ticker": "CMG",
-      "name": "Chipotle Mexican Grill",
-      "pickedAt": "2026-11-23",
-      "list": "supply",
-      "pickClose": 36.25,
-      "curClose": 37.099998474121094,
-      "ret": 2.3,
-      "tradingDays": 15,
-      "stillListed": false
-    },
-    {
-      "ticker": "EIX",
-      "name": "Edison International",
-      "pickedAt": "2026-11-23",
-      "list": "supply",
-      "pickClose": 62.41999816894531,
-      "curClose": 63.33000183105469,
-      "ret": 1.5,
-      "tradingDays": 15,
-      "stillListed": false
-    },
-    {
-      "ticker": "DPZ",
-      "name": "Domino's",
-      "pickedAt": "2026-11-23",
-      "list": "supply",
-      "pickClose": 355.25,
-      "curClose": 360.07000732421875,
-      "ret": 1.4,
-      "tradingDays": 15,
-      "stillListed": false
-    },
-    {
-      "ticker": "OMC",
-      "name": "Omnicom Group",
-      "pickedAt": "2026-11-23",
-      "list": "supply",
-      "pickClose": 87.31999969482422,
-      "curClose": 87.6500015258789,
-      "ret": 0.4,
+      "pickClose": 19.68000030517578,
+      "curClose": 20.8799991607666,
+      "ret": 6.1,
       "tradingDays": 15,
       "stillListed": false
     },
     {
       "ticker": "OKTA",
       "name": "Okta, Inc.",
-      "pickedAt": "2026-11-23",
+      "pickedAt": "2026-11-24",
       "list": "supply",
-      "pickClose": 206.27999877929688,
-      "curClose": 206.5399932861328,
-      "ret": 0.1,
+      "pickClose": 198.1199951171875,
+      "curClose": 209.5399932861328,
+      "ret": 5.8,
       "tradingDays": 15,
       "stillListed": false
     },
     {
-      "ticker": "MSCI",
-      "name": "MSCI",
-      "pickedAt": "2026-11-23",
+      "ticker": "WELL",
+      "name": "Welltower",
+      "pickedAt": "2026-11-24",
+      "list": "supply",
+      "pickClose": 245.13999938964844,
+      "curClose": 253.16000366210938,
+      "ret": 3.3,
+      "tradingDays": 15,
+      "stillListed": false
+    },
+    {
+      "ticker": "VRSN",
+      "name": "Verisign",
+      "pickedAt": "2026-11-24",
+      "list": "trend",
+      "pickClose": 317.25,
+      "curClose": 327.7300109863281,
+      "ret": 3.3,
+      "tradingDays": 15,
+      "stillListed": true
+    },
+    {
+      "ticker": "DPZ",
+      "name": "Domino's",
+      "pickedAt": "2026-11-24",
+      "list": "supply",
+      "pickClose": 356.5199890136719,
+      "curClose": 362.05999755859375,
+      "ret": 1.6,
+      "tradingDays": 15,
+      "stillListed": true
+    },
+    {
+      "ticker": "PCG",
+      "name": "PG&E Corporation",
+      "pickedAt": "2026-11-24",
+      "list": "supply",
+      "pickClose": 14.220000267028809,
+      "curClose": 14.430000305175781,
+      "ret": 1.5,
+      "tradingDays": 15,
+      "stillListed": true
+    },
+    {
+      "ticker": "DGX",
+      "name": "Quest Diagnostics",
+      "pickedAt": "2026-11-24",
       "list": "steady",
-      "pickClose": 627.6400146484375,
-      "curClose": 627.7999877929688,
-      "ret": 0,
+      "pickClose": 265.6099853515625,
+      "curClose": 268.55999755859375,
+      "ret": 1.1,
+      "tradingDays": 15,
+      "stillListed": false
+    },
+    {
+      "ticker": "CMCSA",
+      "name": "Comcast",
+      "pickedAt": "2026-11-24",
+      "list": "trend",
+      "pickClose": 25.3799991607666,
+      "curClose": 25.59000015258789,
+      "ret": 0.8,
+      "tradingDays": 15,
+      "stillListed": false
+    },
+    {
+      "ticker": "EIX",
+      "name": "Edison International",
+      "pickedAt": "2026-11-24",
+      "list": "steady",
+      "pickClose": 62.220001220703125,
+      "curClose": 62.540000915527344,
+      "ret": 0.5,
       "tradingDays": 15,
       "stillListed": false
     },
     {
       "ticker": "EW",
       "name": "Edwards Lifesciences",
-      "pickedAt": "2026-11-23",
+      "pickedAt": "2026-11-24",
       "list": "steady",
-      "pickClose": 105.05999755859375,
-      "curClose": 104.61000061035156,
-      "ret": -0.4,
-      "tradingDays": 15,
-      "stillListed": false
-    },
-    {
-      "ticker": "CHRW",
-      "name": "C.H. Robinson",
-      "pickedAt": "2026-11-23",
-      "list": "steady",
-      "pickClose": 137.1699981689453,
-      "curClose": 136.3300018310547,
-      "ret": -0.6,
-      "tradingDays": 15,
-      "stillListed": false
-    },
-    {
-      "ticker": "TTWO",
-      "name": "Take-Two Interactive",
-      "pickedAt": "2026-11-23",
-      "list": "trend",
-      "pickClose": 209.36000061035156,
-      "curClose": 207.67999267578125,
-      "ret": -0.8,
-      "tradingDays": 15,
-      "stillListed": false
-    },
-    {
-      "ticker": "ZBH",
-      "name": "Zimmer Biomet",
-      "pickedAt": "2026-11-23",
-      "list": "trend",
-      "pickClose": 105.9800033569336,
-      "curClose": 104.66999816894531,
-      "ret": -1.2,
-      "tradingDays": 15,
-      "stillListed": false
-    },
-    {
-      "ticker": "DD",
-      "name": "DuPont",
-      "pickedAt": "2026-11-23",
-      "list": "trend",
-      "pickClose": 151.25,
-      "curClose": 148.7899932861328,
-      "ret": -1.6,
-      "tradingDays": 15,
-      "stillListed": false
-    },
-    {
-      "ticker": "CPAY",
-      "name": "Corpay",
-      "pickedAt": "2026-11-23",
-      "list": "trend",
-      "pickClose": 439.6099853515625,
-      "curClose": 432.7300109863281,
-      "ret": -1.6,
-      "tradingDays": 15,
-      "stillListed": false
-    },
-    {
-      "ticker": "TYL",
-      "name": "Tyler Technologies",
-      "pickedAt": "2026-11-23",
-      "list": "supply",
-      "pickClose": 406.7099914550781,
-      "curClose": 398.2799987792969,
-      "ret": -2.1,
-      "tradingDays": 15,
-      "stillListed": false
-    },
-    {
-      "ticker": "DRI",
-      "name": "Darden Restaurants",
-      "pickedAt": "2026-11-23",
-      "list": "trend",
-      "pickClose": 232.27000427246094,
-      "curClose": 227.1199951171875,
-      "ret": -2.2,
-      "tradingDays": 15,
-      "stillListed": false
-    },
-    {
-      "ticker": "MGM",
-      "name": "MGM Resorts",
-      "pickedAt": "2026-11-23",
-      "list": "supply",
-      "pickClose": 33.689998626708984,
-      "curClose": 32.63999938964844,
-      "ret": -3.1,
-      "tradingDays": 15,
-      "stillListed": false
-    },
-    {
-      "ticker": "VLTO",
-      "name": "Veralto",
-      "pickedAt": "2026-11-23",
-      "list": "supply",
-      "pickClose": 117.77999877929688,
-      "curClose": 113.61000061035156,
-      "ret": -3.5,
-      "tradingDays": 15,
-      "stillListed": false
-    },
-    {
-      "ticker": "PEG",
-      "name": "Public Service Enterprise Group",
-      "pickedAt": "2026-11-23",
-      "list": "supply",
-      "pickClose": 74.51000213623047,
-      "curClose": 71.51000213623047,
-      "ret": -4,
-      "tradingDays": 15,
-      "stillListed": false
-    },
-    {
-      "ticker": "LOW",
-      "name": "Lowe's",
-      "pickedAt": "2026-11-23",
-      "list": "trend",
-      "pickClose": 226.13999938964844,
-      "curClose": 216.74000549316406,
-      "ret": -4.2,
-      "tradingDays": 15,
-      "stillListed": false
-    },
-    {
-      "ticker": "MAR",
-      "name": "Marriott International",
-      "pickedAt": "2026-11-23",
-      "list": "trend",
-      "pickClose": 415.6300048828125,
-      "curClose": 398.010009765625,
-      "ret": -4.2,
-      "tradingDays": 15,
-      "stillListed": false
-    },
-    {
-      "ticker": "ES",
-      "name": "Eversource Energy",
-      "pickedAt": "2026-11-23",
-      "list": "supply",
-      "pickClose": 71.44999694824219,
-      "curClose": 68.36000061035156,
-      "ret": -4.3,
-      "tradingDays": 15,
-      "stillListed": false
-    },
-    {
-      "ticker": "BDX",
-      "name": "Becton Dickinson",
-      "pickedAt": "2026-11-23",
-      "list": "supply",
-      "pickClose": 215.44000244140625,
-      "curClose": 203.9600067138672,
-      "ret": -5.3,
-      "tradingDays": 15,
-      "stillListed": false
-    },
-    {
-      "ticker": "AON",
-      "name": "Aon plc",
-      "pickedAt": "2026-11-23",
-      "list": "supply",
-      "pickClose": 331.8599853515625,
-      "curClose": 314.1300048828125,
-      "ret": -5.3,
-      "tradingDays": 15,
-      "stillListed": false
-    },
-    {
-      "ticker": "SJM",
-      "name": "J.M. Smucker Company (The)",
-      "pickedAt": "2026-11-23",
-      "list": "volume",
-      "pickClose": 132.77999877929688,
-      "curClose": 125.43000030517578,
-      "ret": -5.5,
-      "tradingDays": 15,
-      "stillListed": false
-    },
-    {
-      "ticker": "TGT",
-      "name": "Target Corporation",
-      "pickedAt": "2026-11-23",
-      "list": "trend",
-      "pickClose": 168.19000244140625,
-      "curClose": 158.61000061035156,
-      "ret": -5.7,
-      "tradingDays": 15,
-      "stillListed": false
-    },
-    {
-      "ticker": "AAPL",
-      "name": "Apple Inc.",
-      "pickedAt": "2026-11-23",
-      "list": "trend",
-      "pickClose": 349.0799865722656,
-      "curClose": 327.67999267578125,
-      "ret": -6.1,
-      "tradingDays": 15,
-      "stillListed": false
-    },
-    {
-      "ticker": "FERG",
-      "name": "Ferguson Enterprises",
-      "pickedAt": "2026-11-23",
-      "list": "trend",
-      "pickClose": 252.7899932861328,
-      "curClose": 237.19000244140625,
-      "ret": -6.2,
-      "tradingDays": 15,
-      "stillListed": false
-    },
-    {
-      "ticker": "BBY",
-      "name": "Best Buy",
-      "pickedAt": "2026-11-23",
-      "list": "volume",
-      "pickClose": 97,
-      "curClose": 90.9800033569336,
-      "ret": -6.2,
-      "tradingDays": 15,
-      "stillListed": false
-    },
-    {
-      "ticker": "TMUS",
-      "name": "T-Mobile US",
-      "pickedAt": "2026-11-23",
-      "list": "supply",
-      "pickClose": 166.36000061035156,
-      "curClose": 155.86000061035156,
-      "ret": -6.3,
-      "tradingDays": 15,
-      "stillListed": false
-    },
-    {
-      "ticker": "LUV",
-      "name": "Southwest Airlines",
-      "pickedAt": "2026-11-23",
-      "list": "trend",
-      "pickClose": 45.470001220703125,
-      "curClose": 42.34000015258789,
-      "ret": -6.9,
-      "tradingDays": 15,
-      "stillListed": false
-    },
-    {
-      "ticker": "AIZ",
-      "name": "Assurant",
-      "pickedAt": "2026-11-23",
-      "list": "supply",
-      "pickClose": 319.04998779296875,
-      "curClose": 295.6099853515625,
-      "ret": -7.3,
-      "tradingDays": 15,
-      "stillListed": false
-    },
-    {
-      "ticker": "J",
-      "name": "Jacobs Solutions",
-      "pickedAt": "2026-11-23",
-      "list": "supply",
-      "pickClose": 157.52999877929688,
-      "curClose": 142.5800018310547,
-      "ret": -9.5,
-      "tradingDays": 15,
-      "stillListed": false
-    },
-    {
-      "ticker": "GILD",
-      "name": "Gilead Sciences",
-      "pickedAt": "2026-11-23",
-      "list": "trend",
-      "pickClose": 170.58999633789062,
-      "curClose": 154.42999267578125,
-      "ret": -9.5,
-      "tradingDays": 15,
-      "stillListed": false
-    },
-    {
-      "ticker": "HPE",
-      "name": "Hewlett Packard Enterprise",
-      "pickedAt": "2026-11-23",
-      "list": "volume",
-      "pickClose": 48.02000045776367,
-      "curClose": 42.63999938964844,
-      "ret": -11.2,
-      "tradingDays": 15,
-      "stillListed": false
-    },
-    {
-      "ticker": "ALGN",
-      "name": "Align Technology",
-      "pickedAt": "2026-11-23",
-      "list": "steady",
-      "pickClose": 162.35000610351562,
-      "curClose": 140.8000030517578,
-      "ret": -13.3,
-      "tradingDays": 15,
-      "stillListed": false
-    },
-    {
-      "ticker": "HRL",
-      "name": "Hormel Foods",
-      "pickedAt": "2026-11-23",
-      "list": "trend",
-      "pickClose": 23.079999923706055,
-      "curClose": 18.75,
-      "ret": -18.8,
-      "tradingDays": 15,
-      "stillListed": false
-    },
-    {
-      "ticker": "NVDA",
-      "name": "Nvidia",
-      "pickedAt": "2026-11-23",
-      "list": "volume",
-      "pickClose": 165.0500030517578,
-      "curClose": 119.22000122070312,
-      "ret": -27.8,
+      "pickClose": 106.12000274658203,
+      "curClose": 106.69000244140625,
+      "ret": 0.5,
       "tradingDays": 15,
       "stillListed": false
     },
@@ -1196,130 +1029,9 @@
       "pickedAt": "2026-11-24",
       "list": "trend",
       "pickClose": 362.5199890136719,
-      "curClose": 373.739990234375,
-      "ret": 3.1,
-      "tradingDays": 14,
-      "stillListed": true
-    },
-    {
-      "ticker": "WELL",
-      "name": "Welltower",
-      "pickedAt": "2026-11-24",
-      "list": "supply",
-      "pickClose": 245.13999938964844,
-      "curClose": 251.3800048828125,
-      "ret": 2.5,
-      "tradingDays": 14,
-      "stillListed": false
-    },
-    {
-      "ticker": "VRSN",
-      "name": "Verisign",
-      "pickedAt": "2026-11-24",
-      "list": "trend",
-      "pickClose": 317.25,
-      "curClose": 324.2900085449219,
-      "ret": 2.2,
-      "tradingDays": 14,
-      "stillListed": false
-    },
-    {
-      "ticker": "CMCSA",
-      "name": "Comcast",
-      "pickedAt": "2026-11-24",
-      "list": "trend",
-      "pickClose": 25.3799991607666,
-      "curClose": 25.790000915527344,
-      "ret": 1.6,
-      "tradingDays": 14,
-      "stillListed": false
-    },
-    {
-      "ticker": "DGX",
-      "name": "Quest Diagnostics",
-      "pickedAt": "2026-11-24",
-      "list": "steady",
-      "pickClose": 265.6099853515625,
-      "curClose": 262.82000732421875,
-      "ret": -1.1,
-      "tradingDays": 14,
-      "stillListed": false
-    },
-    {
-      "ticker": "RMD",
-      "name": "ResMed",
-      "pickedAt": "2026-11-24",
-      "list": "trend",
-      "pickClose": 243.44000244140625,
-      "curClose": 237.3800048828125,
-      "ret": -2.5,
-      "tradingDays": 14,
-      "stillListed": false
-    },
-    {
-      "ticker": "WYNN",
-      "name": "Wynn Resorts",
-      "pickedAt": "2026-11-24",
-      "list": "supply",
-      "pickClose": 84.11000061035156,
-      "curClose": 81.77999877929688,
-      "ret": -2.8,
-      "tradingDays": 14,
-      "stillListed": false
-    },
-    {
-      "ticker": "WTW",
-      "name": "Willis Towers Watson",
-      "pickedAt": "2026-11-24",
-      "list": "trend",
-      "pickClose": 346.760009765625,
-      "curClose": 335.82000732421875,
-      "ret": -3.2,
-      "tradingDays": 14,
-      "stillListed": false
-    },
-    {
-      "ticker": "MCK",
-      "name": "McKesson",
-      "pickedAt": "2026-11-24",
-      "list": "trend",
-      "pickClose": 1078.0899658203125,
-      "curClose": 1043.31005859375,
-      "ret": -3.2,
-      "tradingDays": 14,
-      "stillListed": false
-    },
-    {
-      "ticker": "HON",
-      "name": "Honeywell Technologies",
-      "pickedAt": "2026-11-24",
-      "list": "steady",
-      "pickClose": 224.82000732421875,
-      "curClose": 217.27999877929688,
-      "ret": -3.4,
-      "tradingDays": 14,
-      "stillListed": false
-    },
-    {
-      "ticker": "CMS",
-      "name": "CMS Energy",
-      "pickedAt": "2026-11-24",
-      "list": "trend",
-      "pickClose": 71.01000213623047,
-      "curClose": 68.48999786376953,
-      "ret": -3.5,
-      "tradingDays": 14,
-      "stillListed": false
-    },
-    {
-      "ticker": "SPG",
-      "name": "Simon Property Group",
-      "pickedAt": "2026-11-24",
-      "list": "supply",
-      "pickClose": 229.8300018310547,
-      "curClose": 220.02999877929688,
-      "ret": -4.3,
-      "tradingDays": 14,
+      "curClose": 363.54998779296875,
+      "ret": 0.3,
+      "tradingDays": 15,
       "stillListed": false
     },
     {
@@ -1328,9 +1040,53 @@
       "pickedAt": "2026-11-24",
       "list": "trend",
       "pickClose": 183.52000427246094,
-      "curClose": 175.5800018310547,
-      "ret": -4.3,
-      "tradingDays": 14,
+      "curClose": 183.41000366210938,
+      "ret": -0.1,
+      "tradingDays": 15,
+      "stillListed": false
+    },
+    {
+      "ticker": "MSCI",
+      "name": "MSCI",
+      "pickedAt": "2026-11-24",
+      "list": "supply",
+      "pickClose": 633.9199829101562,
+      "curClose": 632.3499755859375,
+      "ret": -0.2,
+      "tradingDays": 15,
+      "stillListed": false
+    },
+    {
+      "ticker": "WTW",
+      "name": "Willis Towers Watson",
+      "pickedAt": "2026-11-24",
+      "list": "trend",
+      "pickClose": 346.760009765625,
+      "curClose": 342,
+      "ret": -1.4,
+      "tradingDays": 15,
+      "stillListed": true
+    },
+    {
+      "ticker": "TYL",
+      "name": "Tyler Technologies",
+      "pickedAt": "2026-11-24",
+      "list": "supply",
+      "pickClose": 412.489990234375,
+      "curClose": 402.9800109863281,
+      "ret": -2.3,
+      "tradingDays": 15,
+      "stillListed": false
+    },
+    {
+      "ticker": "RMD",
+      "name": "ResMed",
+      "pickedAt": "2026-11-24",
+      "list": "trend",
+      "pickClose": 243.44000244140625,
+      "curClose": 237.4199981689453,
+      "ret": -2.5,
+      "tradingDays": 15,
       "stillListed": false
     },
     {
@@ -1339,53 +1095,108 @@
       "pickedAt": "2026-11-24",
       "list": "trend",
       "pickClose": 143.86000061035156,
-      "curClose": 136.2899932861328,
-      "ret": -5.3,
-      "tradingDays": 14,
+      "curClose": 139.82000732421875,
+      "ret": -2.8,
+      "tradingDays": 15,
       "stillListed": false
     },
     {
-      "ticker": "HD",
-      "name": "Home Depot (The)",
+      "ticker": "HON",
+      "name": "Honeywell Technologies",
+      "pickedAt": "2026-11-24",
+      "list": "steady",
+      "pickClose": 224.82000732421875,
+      "curClose": 215.94000244140625,
+      "ret": -3.9,
+      "tradingDays": 15,
+      "stillListed": false
+    },
+    {
+      "ticker": "MCK",
+      "name": "McKesson",
       "pickedAt": "2026-11-24",
       "list": "trend",
-      "pickClose": 353.69000244140625,
-      "curClose": 330.3399963378906,
-      "ret": -6.6,
-      "tradingDays": 14,
+      "pickClose": 1078.0899658203125,
+      "curClose": 1036.5799560546875,
+      "ret": -3.9,
+      "tradingDays": 15,
       "stillListed": false
     },
     {
-      "ticker": "ABBV",
-      "name": "AbbVie",
-      "pickedAt": "2026-11-24",
-      "list": "trend",
-      "pickClose": 300.2799987792969,
-      "curClose": 280.5299987792969,
-      "ret": -6.6,
-      "tradingDays": 14,
-      "stillListed": false
-    },
-    {
-      "ticker": "WRB",
-      "name": "W. R. Berkley Corporation",
+      "ticker": "PEG",
+      "name": "Public Service Enterprise Group",
       "pickedAt": "2026-11-24",
       "list": "supply",
-      "pickClose": 78.72000122070312,
-      "curClose": 72.7699966430664,
-      "ret": -7.6,
-      "tradingDays": 14,
+      "pickClose": 74.93000030517578,
+      "curClose": 71.87000274658203,
+      "ret": -4.1,
+      "tradingDays": 15,
       "stillListed": false
     },
     {
-      "ticker": "AOS",
-      "name": "A. O. Smith",
+      "ticker": "CMS",
+      "name": "CMS Energy",
       "pickedAt": "2026-11-24",
       "list": "trend",
-      "pickClose": 65.94999694824219,
-      "curClose": 60.90999984741211,
-      "ret": -7.6,
-      "tradingDays": 14,
+      "pickClose": 71.01000213623047,
+      "curClose": 67.88999938964844,
+      "ret": -4.4,
+      "tradingDays": 15,
+      "stillListed": false
+    },
+    {
+      "ticker": "OMC",
+      "name": "Omnicom Group",
+      "pickedAt": "2026-11-24",
+      "list": "supply",
+      "pickClose": 89.2300033569336,
+      "curClose": 85.08999633789062,
+      "ret": -4.6,
+      "tradingDays": 15,
+      "stillListed": false
+    },
+    {
+      "ticker": "SPG",
+      "name": "Simon Property Group",
+      "pickedAt": "2026-11-24",
+      "list": "supply",
+      "pickClose": 229.8300018310547,
+      "curClose": 218.7899932861328,
+      "ret": -4.8,
+      "tradingDays": 15,
+      "stillListed": false
+    },
+    {
+      "ticker": "DRI",
+      "name": "Darden Restaurants",
+      "pickedAt": "2026-11-24",
+      "list": "trend",
+      "pickClose": 240.1999969482422,
+      "curClose": 228.0800018310547,
+      "ret": -5,
+      "tradingDays": 15,
+      "stillListed": false
+    },
+    {
+      "ticker": "SJM",
+      "name": "J.M. Smucker Company (The)",
+      "pickedAt": "2026-11-24",
+      "list": "volume",
+      "pickClose": 130.85000610351562,
+      "curClose": 124.33999633789062,
+      "ret": -5,
+      "tradingDays": 15,
+      "stillListed": false
+    },
+    {
+      "ticker": "MGM",
+      "name": "MGM Resorts",
+      "pickedAt": "2026-11-24",
+      "list": "supply",
+      "pickClose": 34.31999969482422,
+      "curClose": 32.560001373291016,
+      "ret": -5.1,
+      "tradingDays": 15,
       "stillListed": false
     },
     {
@@ -1394,31 +1205,64 @@
       "pickedAt": "2026-11-24",
       "list": "volume",
       "pickClose": 154.64999389648438,
-      "curClose": 142.3800048828125,
-      "ret": -7.9,
-      "tradingDays": 14,
+      "curClose": 146.7100067138672,
+      "ret": -5.1,
+      "tradingDays": 15,
       "stillListed": false
     },
     {
-      "ticker": "PNR",
-      "name": "Pentair",
-      "pickedAt": "2026-11-24",
-      "list": "supply",
-      "pickClose": 71.2699966430664,
-      "curClose": 65.31999969482422,
-      "ret": -8.3,
-      "tradingDays": 14,
-      "stillListed": false
-    },
-    {
-      "ticker": "ERIE",
-      "name": "Erie Indemnity",
+      "ticker": "ABBV",
+      "name": "AbbVie",
       "pickedAt": "2026-11-24",
       "list": "trend",
-      "pickClose": 276.0400085449219,
-      "curClose": 251.85000610351562,
-      "ret": -8.8,
-      "tradingDays": 14,
+      "pickClose": 300.2799987792969,
+      "curClose": 284.5,
+      "ret": -5.3,
+      "tradingDays": 15,
+      "stillListed": false
+    },
+    {
+      "ticker": "BDX",
+      "name": "Becton Dickinson",
+      "pickedAt": "2026-11-24",
+      "list": "supply",
+      "pickClose": 220,
+      "curClose": 207.58999633789062,
+      "ret": -5.6,
+      "tradingDays": 15,
+      "stillListed": false
+    },
+    {
+      "ticker": "WYNN",
+      "name": "Wynn Resorts",
+      "pickedAt": "2026-11-24",
+      "list": "supply",
+      "pickClose": 84.11000061035156,
+      "curClose": 79.41000366210938,
+      "ret": -5.6,
+      "tradingDays": 15,
+      "stillListed": false
+    },
+    {
+      "ticker": "ES",
+      "name": "Eversource Energy",
+      "pickedAt": "2026-11-24",
+      "list": "supply",
+      "pickClose": 72.66000366210938,
+      "curClose": 68.5,
+      "ret": -5.7,
+      "tradingDays": 15,
+      "stillListed": false
+    },
+    {
+      "ticker": "BBY",
+      "name": "Best Buy",
+      "pickedAt": "2026-11-24",
+      "list": "volume",
+      "pickClose": 99.62000274658203,
+      "curClose": 93.37000274658203,
+      "ret": -6.3,
+      "tradingDays": 15,
       "stillListed": false
     },
     {
@@ -1427,9 +1271,86 @@
       "pickedAt": "2026-11-24",
       "list": "supply",
       "pickClose": 703.3300170898438,
-      "curClose": 609.9600219726562,
-      "ret": -13.3,
-      "tradingDays": 14,
+      "curClose": 658.010009765625,
+      "ret": -6.4,
+      "tradingDays": 15,
+      "stillListed": false
+    },
+    {
+      "ticker": "HD",
+      "name": "Home Depot (The)",
+      "pickedAt": "2026-11-24",
+      "list": "trend",
+      "pickClose": 353.69000244140625,
+      "curClose": 328.5400085449219,
+      "ret": -7.1,
+      "tradingDays": 15,
+      "stillListed": false
+    },
+    {
+      "ticker": "AIZ",
+      "name": "Assurant",
+      "pickedAt": "2026-11-24",
+      "list": "supply",
+      "pickClose": 322.6400146484375,
+      "curClose": 296.3599853515625,
+      "ret": -8.1,
+      "tradingDays": 15,
+      "stillListed": false
+    },
+    {
+      "ticker": "WRB",
+      "name": "W. R. Berkley Corporation",
+      "pickedAt": "2026-11-24",
+      "list": "supply",
+      "pickClose": 78.72000122070312,
+      "curClose": 71.6500015258789,
+      "ret": -9,
+      "tradingDays": 15,
+      "stillListed": false
+    },
+    {
+      "ticker": "PNR",
+      "name": "Pentair",
+      "pickedAt": "2026-11-24",
+      "list": "supply",
+      "pickClose": 71.2699966430664,
+      "curClose": 64.77999877929688,
+      "ret": -9.1,
+      "tradingDays": 15,
+      "stillListed": false
+    },
+    {
+      "ticker": "AOS",
+      "name": "A. O. Smith",
+      "pickedAt": "2026-11-24",
+      "list": "trend",
+      "pickClose": 65.94999694824219,
+      "curClose": 59.709999084472656,
+      "ret": -9.5,
+      "tradingDays": 15,
+      "stillListed": false
+    },
+    {
+      "ticker": "ERIE",
+      "name": "Erie Indemnity",
+      "pickedAt": "2026-11-24",
+      "list": "trend",
+      "pickClose": 276.0400085449219,
+      "curClose": 249.92999267578125,
+      "ret": -9.5,
+      "tradingDays": 15,
+      "stillListed": true
+    },
+    {
+      "ticker": "GILD",
+      "name": "Gilead Sciences",
+      "pickedAt": "2026-11-24",
+      "list": "trend",
+      "pickClose": 178.2899932861328,
+      "curClose": 155.24000549316406,
+      "ret": -12.9,
+      "tradingDays": 15,
       "stillListed": false
     },
     {
@@ -1438,9 +1359,9 @@
       "pickedAt": "2026-11-24",
       "list": "trend",
       "pickClose": 35.59000015258789,
-      "curClose": 30.68000030517578,
-      "ret": -13.8,
-      "tradingDays": 14,
+      "curClose": 30.290000915527344,
+      "ret": -14.9,
+      "tradingDays": 15,
       "stillListed": false
     },
     {
@@ -1449,9 +1370,9 @@
       "pickedAt": "2026-11-24",
       "list": "supply",
       "pickClose": 58.619998931884766,
-      "curClose": 46.81999969482422,
-      "ret": -20.1,
-      "tradingDays": 14,
+      "curClose": 47.119998931884766,
+      "ret": -19.6,
+      "tradingDays": 15,
       "stillListed": false
     },
     {
@@ -1460,21 +1381,10 @@
       "pickedAt": "2026-11-25",
       "list": "steady",
       "pickClose": 191.44000244140625,
-      "curClose": 220.89999389648438,
-      "ret": 15.4,
-      "tradingDays": 13,
+      "curClose": 221.2899932861328,
+      "ret": 15.6,
+      "tradingDays": 14,
       "stillListed": true
-    },
-    {
-      "ticker": "AWK",
-      "name": "American Water Works",
-      "pickedAt": "2026-11-25",
-      "list": "supply",
-      "pickClose": 152.83999633789062,
-      "curClose": 155.22000122070312,
-      "ret": 1.6,
-      "tradingDays": 13,
-      "stillListed": false
     },
     {
       "ticker": "DELL",
@@ -1482,42 +1392,20 @@
       "pickedAt": "2026-11-25",
       "list": "volume",
       "pickClose": 297.05999755859375,
-      "curClose": 298.29998779296875,
-      "ret": 0.4,
-      "tradingDays": 13,
+      "curClose": 322.70001220703125,
+      "ret": 8.6,
+      "tradingDays": 14,
       "stillListed": false
     },
     {
-      "ticker": "CPRT",
-      "name": "Copart",
+      "ticker": "AWK",
+      "name": "American Water Works",
       "pickedAt": "2026-11-25",
-      "list": "trend",
-      "pickClose": 33.16999816894531,
-      "curClose": 32.72999954223633,
-      "ret": -1.3,
-      "tradingDays": 13,
-      "stillListed": false
-    },
-    {
-      "ticker": "DG",
-      "name": "Dollar General",
-      "pickedAt": "2026-11-25",
-      "list": "trend",
-      "pickClose": 139.27000427246094,
-      "curClose": 137.1999969482422,
-      "ret": -1.5,
-      "tradingDays": 13,
-      "stillListed": true
-    },
-    {
-      "ticker": "INVH",
-      "name": "Invitation Homes",
-      "pickedAt": "2026-11-25",
-      "list": "trend",
-      "pickClose": 27.81999969482422,
-      "curClose": 27.25,
-      "ret": -2,
-      "tradingDays": 13,
+      "list": "supply",
+      "pickClose": 152.83999633789062,
+      "curClose": 152.97000122070312,
+      "ret": 0.1,
+      "tradingDays": 14,
       "stillListed": false
     },
     {
@@ -1526,9 +1414,42 @@
       "pickedAt": "2026-11-25",
       "list": "trend",
       "pickClose": 198.19000244140625,
-      "curClose": 193.57000732421875,
-      "ret": -2.3,
-      "tradingDays": 13,
+      "curClose": 196.49000549316406,
+      "ret": -0.9,
+      "tradingDays": 14,
+      "stillListed": false
+    },
+    {
+      "ticker": "CPRT",
+      "name": "Copart",
+      "pickedAt": "2026-11-25",
+      "list": "trend",
+      "pickClose": 33.16999816894531,
+      "curClose": 32.84000015258789,
+      "ret": -1,
+      "tradingDays": 14,
+      "stillListed": false
+    },
+    {
+      "ticker": "DG",
+      "name": "Dollar General",
+      "pickedAt": "2026-11-25",
+      "list": "trend",
+      "pickClose": 139.27000427246094,
+      "curClose": 137.27000427246094,
+      "ret": -1.4,
+      "tradingDays": 14,
+      "stillListed": true
+    },
+    {
+      "ticker": "INVH",
+      "name": "Invitation Homes",
+      "pickedAt": "2026-11-25",
+      "list": "trend",
+      "pickClose": 27.81999969482422,
+      "curClose": 27.100000381469727,
+      "ret": -2.6,
+      "tradingDays": 14,
       "stillListed": false
     },
     {
@@ -1537,9 +1458,9 @@
       "pickedAt": "2026-11-25",
       "list": "trend",
       "pickClose": 60.25,
-      "curClose": 58.4900016784668,
-      "ret": -2.9,
-      "tradingDays": 13,
+      "curClose": 57.97999954223633,
+      "ret": -3.8,
+      "tradingDays": 14,
       "stillListed": false
     },
     {
@@ -1548,31 +1469,20 @@
       "pickedAt": "2026-11-25",
       "list": "supply",
       "pickClose": 20.709999084472656,
-      "curClose": 19.899999618530273,
-      "ret": -3.9,
-      "tradingDays": 13,
-      "stillListed": false
-    },
-    {
-      "ticker": "WM",
-      "name": "Waste Management",
-      "pickedAt": "2026-11-25",
-      "list": "supply",
-      "pickClose": 247.2899932861328,
-      "curClose": 236.27999877929688,
+      "curClose": 19.770000457763672,
       "ret": -4.5,
-      "tradingDays": 13,
+      "tradingDays": 14,
       "stillListed": false
     },
     {
-      "ticker": "ROL",
-      "name": "Rollins, Inc.",
+      "ticker": "CHRW",
+      "name": "C.H. Robinson",
       "pickedAt": "2026-11-25",
-      "list": "supply",
-      "pickClose": 38.45000076293945,
-      "curClose": 36.5099983215332,
-      "ret": -5,
-      "tradingDays": 13,
+      "list": "steady",
+      "pickClose": 144.82000732421875,
+      "curClose": 138.22000122070312,
+      "ret": -4.6,
+      "tradingDays": 14,
       "stillListed": false
     },
     {
@@ -1581,20 +1491,31 @@
       "pickedAt": "2026-11-25",
       "list": "trend",
       "pickClose": 216.66000366210938,
-      "curClose": 205.82000732421875,
-      "ret": -5,
-      "tradingDays": 13,
+      "curClose": 206.74000549316406,
+      "ret": -4.6,
+      "tradingDays": 14,
       "stillListed": false
     },
     {
-      "ticker": "SHW",
-      "name": "Sherwin-Williams",
+      "ticker": "WM",
+      "name": "Waste Management",
       "pickedAt": "2026-11-25",
-      "list": "trend",
-      "pickClose": 361.0199890136719,
-      "curClose": 335.2300109863281,
-      "ret": -7.1,
-      "tradingDays": 13,
+      "list": "supply",
+      "pickClose": 247.2899932861328,
+      "curClose": 234.32000732421875,
+      "ret": -5.2,
+      "tradingDays": 14,
+      "stillListed": false
+    },
+    {
+      "ticker": "ROL",
+      "name": "Rollins, Inc.",
+      "pickedAt": "2026-11-25",
+      "list": "supply",
+      "pickClose": 38.45000076293945,
+      "curClose": 36.20000076293945,
+      "ret": -5.9,
+      "tradingDays": 14,
       "stillListed": false
     },
     {
@@ -1603,9 +1524,20 @@
       "pickedAt": "2026-11-25",
       "list": "trend",
       "pickClose": 238.6999969482422,
-      "curClose": 220.3300018310547,
-      "ret": -7.7,
-      "tradingDays": 13,
+      "curClose": 223.1699981689453,
+      "ret": -6.5,
+      "tradingDays": 14,
+      "stillListed": false
+    },
+    {
+      "ticker": "SHW",
+      "name": "Sherwin-Williams",
+      "pickedAt": "2026-11-25",
+      "list": "trend",
+      "pickClose": 361.0199890136719,
+      "curClose": 334.95001220703125,
+      "ret": -7.2,
+      "tradingDays": 14,
       "stillListed": false
     },
     {
@@ -1614,42 +1546,9 @@
       "pickedAt": "2026-11-25",
       "list": "volume",
       "pickClose": 271.4200134277344,
-      "curClose": 249.52999877929688,
-      "ret": -8.1,
-      "tradingDays": 13,
-      "stillListed": false
-    },
-    {
-      "ticker": "KHC",
-      "name": "Kraft Heinz",
-      "pickedAt": "2026-11-25",
-      "list": "trend",
-      "pickClose": 26.510000228881836,
-      "curClose": 23.639999389648438,
-      "ret": -10.8,
-      "tradingDays": 13,
-      "stillListed": false
-    },
-    {
-      "ticker": "CSGP",
-      "name": "CoStar Group",
-      "pickedAt": "2026-11-25",
-      "list": "supply",
-      "pickClose": 34.02000045776367,
-      "curClose": 30.09000015258789,
-      "ret": -11.6,
-      "tradingDays": 13,
-      "stillListed": false
-    },
-    {
-      "ticker": "SYK",
-      "name": "Stryker Corporation",
-      "pickedAt": "2026-11-25",
-      "list": "trend",
-      "pickClose": 332.8999938964844,
-      "curClose": 293.489990234375,
-      "ret": -11.8,
-      "tradingDays": 13,
+      "curClose": 247.39999389648438,
+      "ret": -8.8,
+      "tradingDays": 14,
       "stillListed": false
     },
     {
@@ -1658,9 +1557,64 @@
       "pickedAt": "2026-11-25",
       "list": "volume",
       "pickClose": 31.149999618530273,
-      "curClose": 27.34000015258789,
-      "ret": -12.2,
-      "tradingDays": 13,
+      "curClose": 28.360000610351562,
+      "ret": -9,
+      "tradingDays": 14,
+      "stillListed": false
+    },
+    {
+      "ticker": "TTWO",
+      "name": "Take-Two Interactive",
+      "pickedAt": "2026-11-25",
+      "list": "trend",
+      "pickClose": 227.33999633789062,
+      "curClose": 201.5800018310547,
+      "ret": -11.3,
+      "tradingDays": 14,
+      "stillListed": false
+    },
+    {
+      "ticker": "KHC",
+      "name": "Kraft Heinz",
+      "pickedAt": "2026-11-25",
+      "list": "trend",
+      "pickClose": 26.510000228881836,
+      "curClose": 23.309999465942383,
+      "ret": -12.1,
+      "tradingDays": 14,
+      "stillListed": false
+    },
+    {
+      "ticker": "CSGP",
+      "name": "CoStar Group",
+      "pickedAt": "2026-11-25",
+      "list": "supply",
+      "pickClose": 34.02000045776367,
+      "curClose": 29.84000015258789,
+      "ret": -12.3,
+      "tradingDays": 14,
+      "stillListed": false
+    },
+    {
+      "ticker": "SYK",
+      "name": "Stryker Corporation",
+      "pickedAt": "2026-11-25",
+      "list": "trend",
+      "pickClose": 332.8999938964844,
+      "curClose": 291.20001220703125,
+      "ret": -12.5,
+      "tradingDays": 14,
+      "stillListed": false
+    },
+    {
+      "ticker": "ALGN",
+      "name": "Align Technology",
+      "pickedAt": "2026-11-25",
+      "list": "steady",
+      "pickClose": 165.39999389648438,
+      "curClose": 142.41000366210938,
+      "ret": -13.9,
+      "tradingDays": 14,
       "stillListed": false
     },
     {
@@ -1669,9 +1623,9 @@
       "pickedAt": "2026-11-25",
       "list": "trend",
       "pickClose": 3404.4599609375,
-      "curClose": 2954.179931640625,
-      "ret": -13.2,
-      "tradingDays": 13,
+      "curClose": 2927.02001953125,
+      "ret": -14,
+      "tradingDays": 14,
       "stillListed": false
     },
     {
@@ -1680,9 +1634,9 @@
       "pickedAt": "2026-11-27",
       "list": "trend",
       "pickClose": 715.02001953125,
-      "curClose": 765,
-      "ret": 7,
-      "tradingDays": 12,
+      "curClose": 748.489990234375,
+      "ret": 4.7,
+      "tradingDays": 13,
       "stillListed": true
     },
     {
@@ -1691,31 +1645,9 @@
       "pickedAt": "2026-11-27",
       "list": "trend",
       "pickClose": 65.55999755859375,
-      "curClose": 66.30999755859375,
-      "ret": 1.1,
-      "tradingDays": 12,
-      "stillListed": false
-    },
-    {
-      "ticker": "VRTX",
-      "name": "Vertex Pharmaceuticals",
-      "pickedAt": "2026-11-27",
-      "list": "trend",
-      "pickClose": 534.5700073242188,
-      "curClose": 519.8499755859375,
-      "ret": -2.8,
-      "tradingDays": 12,
-      "stillListed": false
-    },
-    {
-      "ticker": "ESS",
-      "name": "Essex Property Trust",
-      "pickedAt": "2026-11-27",
-      "list": "trend",
-      "pickClose": 280.7900085449219,
-      "curClose": 272.30999755859375,
-      "ret": -3,
-      "tradingDays": 12,
+      "curClose": 66.01000213623047,
+      "ret": 0.7,
+      "tradingDays": 13,
       "stillListed": false
     },
     {
@@ -1724,53 +1656,31 @@
       "pickedAt": "2026-11-27",
       "list": "steady",
       "pickClose": 719.22998046875,
-      "curClose": 690.5499877929688,
-      "ret": -4,
-      "tradingDays": 12,
+      "curClose": 699.0700073242188,
+      "ret": -2.8,
+      "tradingDays": 13,
       "stillListed": false
     },
     {
-      "ticker": "BAX",
-      "name": "Baxter International",
-      "pickedAt": "2026-11-27",
-      "list": "supply",
-      "pickClose": 26.790000915527344,
-      "curClose": 25.6200008392334,
-      "ret": -4.4,
-      "tradingDays": 12,
-      "stillListed": false
-    },
-    {
-      "ticker": "HSY",
-      "name": "Hershey Company (The)",
-      "pickedAt": "2026-11-27",
-      "list": "supply",
-      "pickClose": 182.77000427246094,
-      "curClose": 173.4199981689453,
-      "ret": -5.1,
-      "tradingDays": 12,
-      "stillListed": false
-    },
-    {
-      "ticker": "CTAS",
-      "name": "Cintas",
+      "ticker": "VRTX",
+      "name": "Vertex Pharmaceuticals",
       "pickedAt": "2026-11-27",
       "list": "trend",
-      "pickClose": 228.5800018310547,
-      "curClose": 216.52999877929688,
-      "ret": -5.3,
-      "tradingDays": 12,
+      "pickClose": 534.5700073242188,
+      "curClose": 516.9400024414062,
+      "ret": -3.3,
+      "tradingDays": 13,
       "stillListed": false
     },
     {
-      "ticker": "ECL",
-      "name": "Ecolab",
+      "ticker": "ESS",
+      "name": "Essex Property Trust",
       "pickedAt": "2026-11-27",
       "list": "trend",
-      "pickClose": 311.6700134277344,
-      "curClose": 294.1300048828125,
-      "ret": -5.6,
-      "tradingDays": 12,
+      "pickClose": 280.7900085449219,
+      "curClose": 271.0400085449219,
+      "ret": -3.5,
+      "tradingDays": 13,
       "stillListed": false
     },
     {
@@ -1779,9 +1689,42 @@
       "pickedAt": "2026-11-27",
       "list": "trend",
       "pickClose": 319.42999267578125,
-      "curClose": 300.7099914550781,
-      "ret": -5.9,
-      "tradingDays": 12,
+      "curClose": 304.8900146484375,
+      "ret": -4.6,
+      "tradingDays": 13,
+      "stillListed": false
+    },
+    {
+      "ticker": "ECL",
+      "name": "Ecolab",
+      "pickedAt": "2026-11-27",
+      "list": "trend",
+      "pickClose": 311.6700134277344,
+      "curClose": 296.9200134277344,
+      "ret": -4.7,
+      "tradingDays": 13,
+      "stillListed": false
+    },
+    {
+      "ticker": "BAX",
+      "name": "Baxter International",
+      "pickedAt": "2026-11-27",
+      "list": "supply",
+      "pickClose": 26.790000915527344,
+      "curClose": 25.510000228881836,
+      "ret": -4.8,
+      "tradingDays": 13,
+      "stillListed": false
+    },
+    {
+      "ticker": "CTAS",
+      "name": "Cintas",
+      "pickedAt": "2026-11-27",
+      "list": "trend",
+      "pickClose": 228.5800018310547,
+      "curClose": 217.58999633789062,
+      "ret": -4.8,
+      "tradingDays": 13,
       "stillListed": false
     },
     {
@@ -1790,9 +1733,9 @@
       "pickedAt": "2026-11-27",
       "list": "trend",
       "pickClose": 295.04998779296875,
-      "curClose": 276.6600036621094,
-      "ret": -6.2,
-      "tradingDays": 12,
+      "curClose": 278.4599914550781,
+      "ret": -5.6,
+      "tradingDays": 13,
       "stillListed": false
     },
     {
@@ -1801,9 +1744,20 @@
       "pickedAt": "2026-11-27",
       "list": "trend",
       "pickClose": 191.22999572753906,
-      "curClose": 178.25,
-      "ret": -6.8,
-      "tradingDays": 12,
+      "curClose": 178.64999389648438,
+      "ret": -6.6,
+      "tradingDays": 13,
+      "stillListed": false
+    },
+    {
+      "ticker": "HSY",
+      "name": "Hershey Company (The)",
+      "pickedAt": "2026-11-27",
+      "list": "supply",
+      "pickClose": 182.77000427246094,
+      "curClose": 167.27999877929688,
+      "ret": -8.5,
+      "tradingDays": 13,
       "stillListed": false
     },
     {
@@ -1812,9 +1766,9 @@
       "pickedAt": "2026-11-27",
       "list": "trend",
       "pickClose": 407.2900085449219,
-      "curClose": 372.69000244140625,
-      "ret": -8.5,
-      "tradingDays": 12,
+      "curClose": 371.9700012207031,
+      "ret": -8.7,
+      "tradingDays": 13,
       "stillListed": false
     },
     {
@@ -1823,20 +1777,20 @@
       "pickedAt": "2026-11-27",
       "list": "supply",
       "pickClose": 231.57000732421875,
-      "curClose": 211.1300048828125,
-      "ret": -8.8,
-      "tradingDays": 12,
+      "curClose": 210.89999389648438,
+      "ret": -8.9,
+      "tradingDays": 13,
       "stillListed": false
     },
     {
-      "ticker": "LVS",
-      "name": "Las Vegas Sands",
+      "ticker": "TMUS",
+      "name": "T-Mobile US",
       "pickedAt": "2026-11-27",
       "list": "trend",
-      "pickClose": 41.150001525878906,
-      "curClose": 36.459999084472656,
-      "ret": -11.4,
-      "tradingDays": 12,
+      "pickClose": 170.19000244140625,
+      "curClose": 154.07000732421875,
+      "ret": -9.5,
+      "tradingDays": 13,
       "stillListed": false
     },
     {
@@ -1845,9 +1799,9 @@
       "pickedAt": "2026-11-27",
       "list": "trend",
       "pickClose": 97.04000091552734,
-      "curClose": 85.18000030517578,
-      "ret": -12.2,
-      "tradingDays": 12,
+      "curClose": 85.04000091552734,
+      "ret": -12.4,
+      "tradingDays": 13,
       "stillListed": false
     },
     {
@@ -1856,9 +1810,9 @@
       "pickedAt": "2026-11-27",
       "list": "trend",
       "pickClose": 134.49000549316406,
-      "curClose": 116.12999725341797,
-      "ret": -13.7,
-      "tradingDays": 12,
+      "curClose": 114.69999694824219,
+      "ret": -14.7,
+      "tradingDays": 13,
       "stillListed": false
     },
     {
@@ -1867,9 +1821,20 @@
       "pickedAt": "2026-11-27",
       "list": "trend",
       "pickClose": 156.8000030517578,
-      "curClose": 134.5,
-      "ret": -14.2,
-      "tradingDays": 12,
+      "curClose": 132.72999572753906,
+      "ret": -15.4,
+      "tradingDays": 13,
+      "stillListed": false
+    },
+    {
+      "ticker": "LVS",
+      "name": "Las Vegas Sands",
+      "pickedAt": "2026-11-27",
+      "list": "trend",
+      "pickClose": 41.150001525878906,
+      "curClose": 34.2400016784668,
+      "ret": -16.8,
+      "tradingDays": 13,
       "stillListed": false
     },
     {
@@ -1878,9 +1843,20 @@
       "pickedAt": "2026-11-30",
       "list": "volume",
       "pickClose": 328.6400146484375,
-      "curClose": 410.67999267578125,
-      "ret": 25,
-      "tradingDays": 11,
+      "curClose": 436.95001220703125,
+      "ret": 33,
+      "tradingDays": 12,
+      "stillListed": true
+    },
+    {
+      "ticker": "WDC",
+      "name": "Western Digital",
+      "pickedAt": "2026-11-30",
+      "list": "volume",
+      "pickClose": 321.6300048828125,
+      "curClose": 347.79998779296875,
+      "ret": 8.1,
+      "tradingDays": 12,
       "stillListed": false
     },
     {
@@ -1889,97 +1865,9 @@
       "pickedAt": "2026-11-30",
       "list": "volume",
       "pickClose": 59.58000183105469,
-      "curClose": 61.93000030517578,
-      "ret": 3.9,
-      "tradingDays": 11,
-      "stillListed": false
-    },
-    {
-      "ticker": "GEN",
-      "name": "Gen Digital",
-      "pickedAt": "2026-11-30",
-      "list": "volume",
-      "pickClose": 30,
-      "curClose": 30.639999389648438,
-      "ret": 2.1,
-      "tradingDays": 11,
-      "stillListed": false
-    },
-    {
-      "ticker": "DIS",
-      "name": "Walt Disney Company (The)",
-      "pickedAt": "2026-11-30",
-      "list": "steady",
-      "pickClose": 128.58999633789062,
-      "curClose": 129.72000122070312,
-      "ret": 0.9,
-      "tradingDays": 11,
-      "stillListed": true
-    },
-    {
-      "ticker": "LII",
-      "name": "Lennox International",
-      "pickedAt": "2026-11-30",
-      "list": "volume",
-      "pickClose": 349.1000061035156,
-      "curClose": 351.6300048828125,
-      "ret": 0.7,
-      "tradingDays": 11,
-      "stillListed": false
-    },
-    {
-      "ticker": "MAA",
-      "name": "Mid-America Apartment Communities",
-      "pickedAt": "2026-11-30",
-      "list": "volume",
-      "pickClose": 116,
-      "curClose": 116.6500015258789,
-      "ret": 0.6,
-      "tradingDays": 11,
-      "stillListed": false
-    },
-    {
-      "ticker": "MLM",
-      "name": "Martin Marietta Materials",
-      "pickedAt": "2026-11-30",
-      "list": "trend",
-      "pickClose": 544.0999755859375,
-      "curClose": 546.6199951171875,
-      "ret": 0.5,
-      "tradingDays": 11,
-      "stillListed": false
-    },
-    {
-      "ticker": "TRGP",
-      "name": "Targa Resources",
-      "pickedAt": "2026-11-30",
-      "list": "volume",
-      "pickClose": 289.8299865722656,
-      "curClose": 290.69000244140625,
-      "ret": 0.3,
-      "tradingDays": 11,
-      "stillListed": false
-    },
-    {
-      "ticker": "NDAQ",
-      "name": "Nasdaq, Inc.",
-      "pickedAt": "2026-11-30",
-      "list": "trend",
-      "pickClose": 109.37999725341797,
-      "curClose": 108.68000030517578,
-      "ret": -0.6,
-      "tradingDays": 11,
-      "stillListed": false
-    },
-    {
-      "ticker": "MSI",
-      "name": "Motorola Solutions",
-      "pickedAt": "2026-11-30",
-      "list": "supply",
-      "pickClose": 546.75,
-      "curClose": 542.1099853515625,
-      "ret": -0.8,
-      "tradingDays": 11,
+      "curClose": 61.59000015258789,
+      "ret": 3.4,
+      "tradingDays": 12,
       "stillListed": false
     },
     {
@@ -1988,10 +1876,76 @@
       "pickedAt": "2026-11-30",
       "list": "volume",
       "pickClose": 370.7699890136719,
-      "curClose": 367.67999267578125,
-      "ret": -0.8,
-      "tradingDays": 11,
+      "curClose": 381.55999755859375,
+      "ret": 2.9,
+      "tradingDays": 12,
       "stillListed": true
+    },
+    {
+      "ticker": "WAT",
+      "name": "Waters Corporation",
+      "pickedAt": "2026-11-30",
+      "list": "trend",
+      "pickClose": 470.9100036621094,
+      "curClose": 480.32000732421875,
+      "ret": 2,
+      "tradingDays": 12,
+      "stillListed": false
+    },
+    {
+      "ticker": "GEN",
+      "name": "Gen Digital",
+      "pickedAt": "2026-11-30",
+      "list": "volume",
+      "pickClose": 30,
+      "curClose": 30.3700008392334,
+      "ret": 1.2,
+      "tradingDays": 12,
+      "stillListed": false
+    },
+    {
+      "ticker": "MAA",
+      "name": "Mid-America Apartment Communities",
+      "pickedAt": "2026-11-30",
+      "list": "volume",
+      "pickClose": 116,
+      "curClose": 117.27999877929688,
+      "ret": 1.1,
+      "tradingDays": 12,
+      "stillListed": true
+    },
+    {
+      "ticker": "TRGP",
+      "name": "Targa Resources",
+      "pickedAt": "2026-11-30",
+      "list": "volume",
+      "pickClose": 289.8299865722656,
+      "curClose": 290.5,
+      "ret": 0.2,
+      "tradingDays": 12,
+      "stillListed": false
+    },
+    {
+      "ticker": "NDAQ",
+      "name": "Nasdaq, Inc.",
+      "pickedAt": "2026-11-30",
+      "list": "trend",
+      "pickClose": 109.37999725341797,
+      "curClose": 109.2699966430664,
+      "ret": -0.1,
+      "tradingDays": 12,
+      "stillListed": false
+    },
+    {
+      "ticker": "MLM",
+      "name": "Martin Marietta Materials",
+      "pickedAt": "2026-11-30",
+      "list": "trend",
+      "pickClose": 544.0999755859375,
+      "curClose": 540.9600219726562,
+      "ret": -0.6,
+      "tradingDays": 12,
+      "stillListed": false
     },
     {
       "ticker": "TDY",
@@ -1999,9 +1953,20 @@
       "pickedAt": "2026-11-30",
       "list": "trend",
       "pickClose": 648.75,
-      "curClose": 641.4299926757812,
-      "ret": -1.1,
-      "tradingDays": 11,
+      "curClose": 644.1500244140625,
+      "ret": -0.7,
+      "tradingDays": 12,
+      "stillListed": false
+    },
+    {
+      "ticker": "MSI",
+      "name": "Motorola Solutions",
+      "pickedAt": "2026-11-30",
+      "list": "supply",
+      "pickClose": 546.75,
+      "curClose": 542.239990234375,
+      "ret": -0.8,
+      "tradingDays": 12,
       "stillListed": false
     },
     {
@@ -2010,152 +1975,31 @@
       "pickedAt": "2026-11-30",
       "list": "volume",
       "pickClose": 73.87000274658203,
-      "curClose": 72.87999725341797,
-      "ret": -1.3,
-      "tradingDays": 11,
+      "curClose": 72.70999908447266,
+      "ret": -1.6,
+      "tradingDays": 12,
       "stillListed": false
     },
     {
-      "ticker": "WAT",
-      "name": "Waters Corporation",
+      "ticker": "DIS",
+      "name": "Walt Disney Company (The)",
       "pickedAt": "2026-11-30",
-      "list": "trend",
-      "pickClose": 470.9100036621094,
-      "curClose": 460.6000061035156,
-      "ret": -2.2,
-      "tradingDays": 11,
-      "stillListed": false
-    },
-    {
-      "ticker": "WDC",
-      "name": "Western Digital",
-      "pickedAt": "2026-11-30",
-      "list": "volume",
-      "pickClose": 321.6300048828125,
-      "curClose": 313.1600036621094,
-      "ret": -2.6,
-      "tradingDays": 11,
-      "stillListed": false
-    },
-    {
-      "ticker": "LMT",
-      "name": "Lockheed Martin",
-      "pickedAt": "2026-11-30",
-      "list": "trend",
-      "pickClose": 610.6500244140625,
-      "curClose": 588.219970703125,
-      "ret": -3.7,
-      "tradingDays": 11,
+      "list": "steady",
+      "pickClose": 128.58999633789062,
+      "curClose": 126.23999786376953,
+      "ret": -1.8,
+      "tradingDays": 12,
       "stillListed": true
     },
     {
-      "ticker": "IEX",
-      "name": "IDEX Corporation",
-      "pickedAt": "2026-11-30",
-      "list": "steady",
-      "pickClose": 231.66000366210938,
-      "curClose": 222.64999389648438,
-      "ret": -3.9,
-      "tradingDays": 11,
-      "stillListed": false
-    },
-    {
-      "ticker": "COO",
-      "name": "Cooper Companies (The)",
+      "ticker": "LII",
+      "name": "Lennox International",
       "pickedAt": "2026-11-30",
       "list": "volume",
-      "pickClose": 60.81999969482422,
-      "curClose": 58.22999954223633,
-      "ret": -4.3,
-      "tradingDays": 11,
-      "stillListed": false
-    },
-    {
-      "ticker": "MRK",
-      "name": "Merck & Co.",
-      "pickedAt": "2026-11-30",
-      "list": "volume",
-      "pickClose": 142.16000366210938,
-      "curClose": 135.94000244140625,
-      "ret": -4.4,
-      "tradingDays": 11,
-      "stillListed": false
-    },
-    {
-      "ticker": "WY",
-      "name": "Weyerhaeuser",
-      "pickedAt": "2026-11-30",
-      "list": "volume",
-      "pickClose": 20.809999465942383,
-      "curClose": 19.690000534057617,
-      "ret": -5.4,
-      "tradingDays": 11,
-      "stillListed": false
-    },
-    {
-      "ticker": "UPS",
-      "name": "United Parcel Service",
-      "pickedAt": "2026-11-30",
-      "list": "supply",
-      "pickClose": 113.56999969482422,
-      "curClose": 107.16999816894531,
-      "ret": -5.6,
-      "tradingDays": 11,
-      "stillListed": false
-    },
-    {
-      "ticker": "IR",
-      "name": "Ingersoll Rand",
-      "pickedAt": "2026-11-30",
-      "list": "trend",
-      "pickClose": 85.66000366210938,
-      "curClose": 80.83000183105469,
-      "ret": -5.6,
-      "tradingDays": 11,
-      "stillListed": false
-    },
-    {
-      "ticker": "GRMN",
-      "name": "Garmin",
-      "pickedAt": "2026-11-30",
-      "list": "trend",
-      "pickClose": 287.0199890136719,
-      "curClose": 271.0299987792969,
-      "ret": -5.6,
-      "tradingDays": 11,
-      "stillListed": false
-    },
-    {
-      "ticker": "TXT",
-      "name": "Textron",
-      "pickedAt": "2026-11-30",
-      "list": "volume",
-      "pickClose": 83.12999725341797,
-      "curClose": 78.51000213623047,
-      "ret": -5.6,
-      "tradingDays": 11,
-      "stillListed": false
-    },
-    {
-      "ticker": "SBUX",
-      "name": "Starbucks",
-      "pickedAt": "2026-11-30",
-      "list": "steady",
-      "pickClose": 109.26000213623047,
-      "curClose": 102.9000015258789,
-      "ret": -5.8,
-      "tradingDays": 11,
-      "stillListed": false
-    },
-    {
-      "ticker": "RL",
-      "name": "Ralph Lauren Corporation",
-      "pickedAt": "2026-11-30",
-      "list": "trend",
-      "pickClose": 401.7200012207031,
-      "curClose": 376.0199890136719,
-      "ret": -6.4,
-      "tradingDays": 11,
+      "pickClose": 349.1000061035156,
+      "curClose": 342.80999755859375,
+      "ret": -1.8,
+      "tradingDays": 12,
       "stillListed": false
     },
     {
@@ -2164,20 +2008,64 @@
       "pickedAt": "2026-11-30",
       "list": "trend",
       "pickClose": 346.6400146484375,
-      "curClose": 321.2200012207031,
-      "ret": -7.3,
-      "tradingDays": 11,
+      "curClose": 338.760009765625,
+      "ret": -2.3,
+      "tradingDays": 12,
       "stillListed": false
     },
     {
-      "ticker": "L",
-      "name": "Loews Corporation",
+      "ticker": "IEX",
+      "name": "IDEX Corporation",
+      "pickedAt": "2026-11-30",
+      "list": "steady",
+      "pickClose": 231.66000366210938,
+      "curClose": 224.89999389648438,
+      "ret": -2.9,
+      "tradingDays": 12,
+      "stillListed": false
+    },
+    {
+      "ticker": "COO",
+      "name": "Cooper Companies (The)",
       "pickedAt": "2026-11-30",
       "list": "volume",
-      "pickClose": 110.22000122070312,
-      "curClose": 102.05000305175781,
-      "ret": -7.4,
-      "tradingDays": 11,
+      "pickClose": 60.81999969482422,
+      "curClose": 58.86000061035156,
+      "ret": -3.2,
+      "tradingDays": 12,
+      "stillListed": false
+    },
+    {
+      "ticker": "IR",
+      "name": "Ingersoll Rand",
+      "pickedAt": "2026-11-30",
+      "list": "trend",
+      "pickClose": 85.66000366210938,
+      "curClose": 82.51000213623047,
+      "ret": -3.7,
+      "tradingDays": 12,
+      "stillListed": false
+    },
+    {
+      "ticker": "RL",
+      "name": "Ralph Lauren Corporation",
+      "pickedAt": "2026-11-30",
+      "list": "trend",
+      "pickClose": 401.7200012207031,
+      "curClose": 383.3599853515625,
+      "ret": -4.6,
+      "tradingDays": 12,
+      "stillListed": false
+    },
+    {
+      "ticker": "GRMN",
+      "name": "Garmin",
+      "pickedAt": "2026-11-30",
+      "list": "trend",
+      "pickClose": 287.0199890136719,
+      "curClose": 273.2099914550781,
+      "ret": -4.8,
+      "tradingDays": 12,
       "stillListed": false
     },
     {
@@ -2186,20 +2074,75 @@
       "pickedAt": "2026-11-30",
       "list": "volume",
       "pickClose": 649.7899780273438,
-      "curClose": 599.2000122070312,
-      "ret": -7.8,
-      "tradingDays": 11,
+      "curClose": 618.47998046875,
+      "ret": -4.8,
+      "tradingDays": 12,
       "stillListed": false
     },
     {
-      "ticker": "EL",
-      "name": "Estée Lauder Companies (The)",
+      "ticker": "UPS",
+      "name": "United Parcel Service",
+      "pickedAt": "2026-11-30",
+      "list": "supply",
+      "pickClose": 113.56999969482422,
+      "curClose": 107.69000244140625,
+      "ret": -5.2,
+      "tradingDays": 12,
+      "stillListed": false
+    },
+    {
+      "ticker": "LMT",
+      "name": "Lockheed Martin",
       "pickedAt": "2026-11-30",
       "list": "trend",
-      "pickClose": 114.94000244140625,
-      "curClose": 105.83999633789062,
+      "pickClose": 610.6500244140625,
+      "curClose": 578.2999877929688,
+      "ret": -5.3,
+      "tradingDays": 12,
+      "stillListed": false
+    },
+    {
+      "ticker": "MRK",
+      "name": "Merck & Co.",
+      "pickedAt": "2026-11-30",
+      "list": "volume",
+      "pickClose": 142.16000366210938,
+      "curClose": 134.27000427246094,
+      "ret": -5.6,
+      "tradingDays": 12,
+      "stillListed": false
+    },
+    {
+      "ticker": "L",
+      "name": "Loews Corporation",
+      "pickedAt": "2026-11-30",
+      "list": "volume",
+      "pickClose": 110.22000122070312,
+      "curClose": 102.2300033569336,
+      "ret": -7.2,
+      "tradingDays": 12,
+      "stillListed": false
+    },
+    {
+      "ticker": "WY",
+      "name": "Weyerhaeuser",
+      "pickedAt": "2026-11-30",
+      "list": "volume",
+      "pickClose": 20.809999465942383,
+      "curClose": 19.280000686645508,
+      "ret": -7.4,
+      "tradingDays": 12,
+      "stillListed": false
+    },
+    {
+      "ticker": "SBUX",
+      "name": "Starbucks",
+      "pickedAt": "2026-11-30",
+      "list": "steady",
+      "pickClose": 109.26000213623047,
+      "curClose": 100.61000061035156,
       "ret": -7.9,
-      "tradingDays": 11,
+      "tradingDays": 12,
       "stillListed": false
     },
     {
@@ -2208,9 +2151,31 @@
       "pickedAt": "2026-11-30",
       "list": "trend",
       "pickClose": 530.3400268554688,
-      "curClose": 487.8800048828125,
+      "curClose": 487.9100036621094,
       "ret": -8,
-      "tradingDays": 11,
+      "tradingDays": 12,
+      "stillListed": false
+    },
+    {
+      "ticker": "TXT",
+      "name": "Textron",
+      "pickedAt": "2026-11-30",
+      "list": "volume",
+      "pickClose": 83.12999725341797,
+      "curClose": 76.48999786376953,
+      "ret": -8,
+      "tradingDays": 12,
+      "stillListed": false
+    },
+    {
+      "ticker": "EL",
+      "name": "Estée Lauder Companies (The)",
+      "pickedAt": "2026-11-30",
+      "list": "trend",
+      "pickClose": 114.94000244140625,
+      "curClose": 105.5,
+      "ret": -8.2,
+      "tradingDays": 12,
       "stillListed": false
     },
     {
@@ -2219,9 +2184,20 @@
       "pickedAt": "2026-11-30",
       "list": "volume",
       "pickClose": 243.8000030517578,
-      "curClose": 218.6300048828125,
-      "ret": -10.3,
-      "tradingDays": 11,
+      "curClose": 220.8300018310547,
+      "ret": -9.4,
+      "tradingDays": 12,
+      "stillListed": true
+    },
+    {
+      "ticker": "AIG",
+      "name": "American International Group",
+      "pickedAt": "2026-11-30",
+      "list": "trend",
+      "pickClose": 81.94000244140625,
+      "curClose": 73.29000091552734,
+      "ret": -10.6,
+      "tradingDays": 12,
       "stillListed": false
     },
     {
@@ -2230,20 +2206,9 @@
       "pickedAt": "2026-11-30",
       "list": "trend",
       "pickClose": 121.70999908447266,
-      "curClose": 108.7300033569336,
-      "ret": -10.7,
-      "tradingDays": 11,
-      "stillListed": false
-    },
-    {
-      "ticker": "APD",
-      "name": "Air Products",
-      "pickedAt": "2026-11-30",
-      "list": "trend",
-      "pickClose": 318.2099914550781,
-      "curClose": 283.3699951171875,
+      "curClose": 108.4800033569336,
       "ret": -10.9,
-      "tradingDays": 11,
+      "tradingDays": 12,
       "stillListed": false
     },
     {
@@ -2252,42 +2217,9 @@
       "pickedAt": "2026-11-30",
       "list": "trend",
       "pickClose": 137.8800048828125,
-      "curClose": 122.9000015258789,
-      "ret": -10.9,
-      "tradingDays": 11,
-      "stillListed": false
-    },
-    {
-      "ticker": "AMCR",
-      "name": "Amcor",
-      "pickedAt": "2026-11-30",
-      "list": "trend",
-      "pickClose": 45.52000045776367,
-      "curClose": 40.58000183105469,
-      "ret": -10.9,
-      "tradingDays": 11,
-      "stillListed": false
-    },
-    {
-      "ticker": "AIG",
-      "name": "American International Group",
-      "pickedAt": "2026-11-30",
-      "list": "trend",
-      "pickClose": 81.94000244140625,
-      "curClose": 72.83000183105469,
-      "ret": -11.1,
-      "tradingDays": 11,
-      "stillListed": false
-    },
-    {
-      "ticker": "TSLA",
-      "name": "Tesla, Inc.",
-      "pickedAt": "2026-11-30",
-      "list": "trend",
-      "pickClose": 413.7300109863281,
-      "curClose": 366.17999267578125,
-      "ret": -11.5,
-      "tradingDays": 11,
+      "curClose": 122.41000366210938,
+      "ret": -11.2,
+      "tradingDays": 12,
       "stillListed": false
     },
     {
@@ -2296,20 +2228,42 @@
       "pickedAt": "2026-11-30",
       "list": "supply",
       "pickClose": 38.959999084472656,
-      "curClose": 34.29999923706055,
-      "ret": -12,
-      "tradingDays": 11,
+      "curClose": 34.54999923706055,
+      "ret": -11.3,
+      "tradingDays": 12,
       "stillListed": false
     },
     {
-      "ticker": "BMY",
-      "name": "Bristol Myers Squibb",
+      "ticker": "APD",
+      "name": "Air Products",
       "pickedAt": "2026-11-30",
-      "list": "volume",
-      "pickClose": 62.150001525878906,
-      "curClose": 53.5,
-      "ret": -13.9,
-      "tradingDays": 11,
+      "list": "trend",
+      "pickClose": 318.2099914550781,
+      "curClose": 281.8900146484375,
+      "ret": -11.4,
+      "tradingDays": 12,
+      "stillListed": false
+    },
+    {
+      "ticker": "AMCR",
+      "name": "Amcor",
+      "pickedAt": "2026-11-30",
+      "list": "trend",
+      "pickClose": 45.52000045776367,
+      "curClose": 40.09000015258789,
+      "ret": -11.9,
+      "tradingDays": 12,
+      "stillListed": false
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla, Inc.",
+      "pickedAt": "2026-11-30",
+      "list": "trend",
+      "pickClose": 413.7300109863281,
+      "curClose": 363.55999755859375,
+      "ret": -12.1,
+      "tradingDays": 12,
       "stillListed": false
     },
     {
@@ -2318,20 +2272,20 @@
       "pickedAt": "2026-11-30",
       "list": "trend",
       "pickClose": 123.58000183105469,
-      "curClose": 105.93000030517578,
-      "ret": -14.3,
-      "tradingDays": 11,
+      "curClose": 106.3499984741211,
+      "ret": -13.9,
+      "tradingDays": 12,
       "stillListed": false
     },
     {
-      "ticker": "LDOS",
-      "name": "Leidos",
-      "pickedAt": "2026-12-02",
-      "list": "trend",
-      "pickClose": 131.97999572753906,
-      "curClose": 134.86000061035156,
-      "ret": 2.2,
-      "tradingDays": 9,
+      "ticker": "BMY",
+      "name": "Bristol Myers Squibb",
+      "pickedAt": "2026-11-30",
+      "list": "volume",
+      "pickClose": 62.150001525878906,
+      "curClose": 53.459999084472656,
+      "ret": -14,
+      "tradingDays": 12,
       "stillListed": false
     },
     {
@@ -2340,9 +2294,20 @@
       "pickedAt": "2026-12-02",
       "list": "trend",
       "pickClose": 67.98999786376953,
-      "curClose": 69.31999969482422,
-      "ret": 2,
-      "tradingDays": 9,
+      "curClose": 69.05999755859375,
+      "ret": 1.6,
+      "tradingDays": 10,
+      "stillListed": false
+    },
+    {
+      "ticker": "LDOS",
+      "name": "Leidos",
+      "pickedAt": "2026-12-02",
+      "list": "trend",
+      "pickClose": 131.97999572753906,
+      "curClose": 133.41000366210938,
+      "ret": 1.1,
+      "tradingDays": 10,
       "stillListed": false
     },
     {
@@ -2351,20 +2316,9 @@
       "pickedAt": "2026-12-02",
       "list": "steady",
       "pickClose": 381.010009765625,
-      "curClose": 374.0400085449219,
-      "ret": -1.8,
-      "tradingDays": 9,
-      "stillListed": false
-    },
-    {
-      "ticker": "GE",
-      "name": "GE Aerospace",
-      "pickedAt": "2026-12-02",
-      "list": "trend",
-      "pickClose": 338.1600036621094,
-      "curClose": 329.1499938964844,
-      "ret": -2.7,
-      "tradingDays": 9,
+      "curClose": 379.70001220703125,
+      "ret": -0.3,
+      "tradingDays": 10,
       "stillListed": false
     },
     {
@@ -2373,9 +2327,20 @@
       "pickedAt": "2026-12-02",
       "list": "trend",
       "pickClose": 323.6300048828125,
-      "curClose": 313.010009765625,
-      "ret": -3.3,
-      "tradingDays": 9,
+      "curClose": 307.0400085449219,
+      "ret": -5.1,
+      "tradingDays": 10,
+      "stillListed": false
+    },
+    {
+      "ticker": "GE",
+      "name": "GE Aerospace",
+      "pickedAt": "2026-12-02",
+      "list": "trend",
+      "pickClose": 338.1600036621094,
+      "curClose": 320.20001220703125,
+      "ret": -5.3,
+      "tradingDays": 10,
       "stillListed": false
     },
     {
@@ -2384,20 +2349,9 @@
       "pickedAt": "2026-12-02",
       "list": "trend",
       "pickClose": 41.43000030517578,
-      "curClose": 39.119998931884766,
-      "ret": -5.6,
-      "tradingDays": 9,
-      "stillListed": false
-    },
-    {
-      "ticker": "RCL",
-      "name": "Royal Caribbean Group",
-      "pickedAt": "2026-12-02",
-      "list": "trend",
-      "pickClose": 330.6499938964844,
-      "curClose": 309.4700012207031,
-      "ret": -6.4,
-      "tradingDays": 9,
+      "curClose": 38.7400016784668,
+      "ret": -6.5,
+      "tradingDays": 10,
       "stillListed": false
     },
     {
@@ -2406,31 +2360,20 @@
       "pickedAt": "2026-12-02",
       "list": "trend",
       "pickClose": 130.2899932861328,
-      "curClose": 121.0199966430664,
-      "ret": -7.1,
-      "tradingDays": 9,
+      "curClose": 121.52999877929688,
+      "ret": -6.7,
+      "tradingDays": 10,
       "stillListed": false
     },
     {
-      "ticker": "NSC",
-      "name": "Norfolk Southern",
+      "ticker": "RCL",
+      "name": "Royal Caribbean Group",
       "pickedAt": "2026-12-02",
       "list": "trend",
-      "pickClose": 338.260009765625,
-      "curClose": 313.1600036621094,
+      "pickClose": 330.6499938964844,
+      "curClose": 306.1700134277344,
       "ret": -7.4,
-      "tradingDays": 9,
-      "stillListed": false
-    },
-    {
-      "ticker": "UNP",
-      "name": "Union Pacific Corporation",
-      "pickedAt": "2026-12-02",
-      "list": "trend",
-      "pickClose": 303.5400085449219,
-      "curClose": 279.5299987792969,
-      "ret": -7.9,
-      "tradingDays": 9,
+      "tradingDays": 10,
       "stillListed": false
     },
     {
@@ -2439,9 +2382,9 @@
       "pickedAt": "2026-12-02",
       "list": "steady",
       "pickClose": 67.93000030517578,
-      "curClose": 61.81999969482422,
-      "ret": -9,
-      "tradingDays": 9,
+      "curClose": 62.7599983215332,
+      "ret": -7.6,
+      "tradingDays": 10,
       "stillListed": false
     },
     {
@@ -2450,9 +2393,31 @@
       "pickedAt": "2026-12-02",
       "list": "trend",
       "pickClose": 87.47000122070312,
-      "curClose": 79.19999694824219,
-      "ret": -9.5,
-      "tradingDays": 9,
+      "curClose": 80.08999633789062,
+      "ret": -8.4,
+      "tradingDays": 10,
+      "stillListed": false
+    },
+    {
+      "ticker": "NSC",
+      "name": "Norfolk Southern",
+      "pickedAt": "2026-12-02",
+      "list": "trend",
+      "pickClose": 338.260009765625,
+      "curClose": 308.9599914550781,
+      "ret": -8.7,
+      "tradingDays": 10,
+      "stillListed": false
+    },
+    {
+      "ticker": "UNP",
+      "name": "Union Pacific Corporation",
+      "pickedAt": "2026-12-02",
+      "list": "trend",
+      "pickClose": 303.5400085449219,
+      "curClose": 275.75,
+      "ret": -9.2,
+      "tradingDays": 10,
       "stillListed": false
     },
     {
@@ -2461,9 +2426,9 @@
       "pickedAt": "2026-12-02",
       "list": "supply",
       "pickClose": 69.94000244140625,
-      "curClose": 62.84000015258789,
-      "ret": -10.2,
-      "tradingDays": 9,
+      "curClose": 63.40999984741211,
+      "ret": -9.3,
+      "tradingDays": 10,
       "stillListed": false
     },
     {
@@ -2472,20 +2437,9 @@
       "pickedAt": "2026-12-02",
       "list": "supply",
       "pickClose": 323.989990234375,
-      "curClose": 289.70001220703125,
-      "ret": -10.6,
-      "tradingDays": 9,
-      "stillListed": false
-    },
-    {
-      "ticker": "EOG",
-      "name": "EOG Resources",
-      "pickedAt": "2026-12-02",
-      "list": "trend",
-      "pickClose": 153.4199981689453,
-      "curClose": 135.6300048828125,
-      "ret": -11.6,
-      "tradingDays": 9,
+      "curClose": 292.20001220703125,
+      "ret": -9.8,
+      "tradingDays": 10,
       "stillListed": false
     },
     {
@@ -2494,9 +2448,9 @@
       "pickedAt": "2026-12-02",
       "list": "trend",
       "pickClose": 150.3699951171875,
-      "curClose": 132.85000610351562,
-      "ret": -11.7,
-      "tradingDays": 9,
+      "curClose": 135.3800048828125,
+      "ret": -10,
+      "tradingDays": 10,
       "stillListed": false
     },
     {
@@ -2505,9 +2459,20 @@
       "pickedAt": "2026-12-02",
       "list": "trend",
       "pickClose": 34.70000076293945,
-      "curClose": 29.90999984741211,
-      "ret": -13.8,
-      "tradingDays": 9,
+      "curClose": 30.729999542236328,
+      "ret": -11.4,
+      "tradingDays": 10,
+      "stillListed": false
+    },
+    {
+      "ticker": "EOG",
+      "name": "EOG Resources",
+      "pickedAt": "2026-12-02",
+      "list": "trend",
+      "pickClose": 153.4199981689453,
+      "curClose": 134.25,
+      "ret": -12.5,
+      "tradingDays": 10,
       "stillListed": false
     },
     {
@@ -2516,9 +2481,9 @@
       "pickedAt": "2026-12-03",
       "list": "volume",
       "pickClose": 164.5800018310547,
-      "curClose": 171.60000610351562,
-      "ret": 4.3,
-      "tradingDays": 8,
+      "curClose": 174.1300048828125,
+      "ret": 5.8,
+      "tradingDays": 9,
       "stillListed": false
     },
     {
@@ -2527,119 +2492,9 @@
       "pickedAt": "2026-12-03",
       "list": "trend",
       "pickClose": 1219.1199951171875,
-      "curClose": 1249.1500244140625,
-      "ret": 2.5,
-      "tradingDays": 8,
-      "stillListed": false
-    },
-    {
-      "ticker": "ABNB",
-      "name": "Airbnb",
-      "pickedAt": "2026-12-03",
-      "list": "trend",
-      "pickClose": 182.17999267578125,
-      "curClose": 180.1199951171875,
-      "ret": -1.1,
-      "tradingDays": 8,
-      "stillListed": false
-    },
-    {
-      "ticker": "PG",
-      "name": "Procter & Gamble",
-      "pickedAt": "2026-12-03",
-      "list": "steady",
-      "pickClose": 175.14999389648438,
-      "curClose": 171.83999633789062,
-      "ret": -1.9,
-      "tradingDays": 8,
-      "stillListed": false
-    },
-    {
-      "ticker": "RTX",
-      "name": "RTX Corporation",
-      "pickedAt": "2026-12-03",
-      "list": "trend",
-      "pickClose": 205.49000549316406,
-      "curClose": 199.64999389648438,
-      "ret": -2.8,
-      "tradingDays": 8,
-      "stillListed": false
-    },
-    {
-      "ticker": "IBM",
-      "name": "IBM",
-      "pickedAt": "2026-12-03",
-      "list": "volume",
-      "pickClose": 274.6700134277344,
-      "curClose": 265.6400146484375,
-      "ret": -3.3,
-      "tradingDays": 8,
-      "stillListed": false
-    },
-    {
-      "ticker": "CHD",
-      "name": "Church & Dwight",
-      "pickedAt": "2026-12-03",
-      "list": "supply",
-      "pickClose": 113.4800033569336,
-      "curClose": 109.63999938964844,
-      "ret": -3.4,
-      "tradingDays": 8,
-      "stillListed": false
-    },
-    {
-      "ticker": "MO",
-      "name": "Altria",
-      "pickedAt": "2026-12-03",
-      "list": "trend",
-      "pickClose": 77.12999725341797,
-      "curClose": 73.62999725341797,
-      "ret": -4.5,
-      "tradingDays": 8,
-      "stillListed": false
-    },
-    {
-      "ticker": "NOC",
-      "name": "Northrop Grumman",
-      "pickedAt": "2026-12-03",
-      "list": "trend",
-      "pickClose": 585.6300048828125,
-      "curClose": 558.4099731445312,
-      "ret": -4.6,
-      "tradingDays": 8,
-      "stillListed": false
-    },
-    {
-      "ticker": "SO",
-      "name": "Southern Company",
-      "pickedAt": "2026-12-03",
-      "list": "supply",
-      "pickClose": 96.1500015258789,
-      "curClose": 91.5,
-      "ret": -4.8,
-      "tradingDays": 8,
-      "stillListed": false
-    },
-    {
-      "ticker": "PANW",
-      "name": "Palo Alto Networks",
-      "pickedAt": "2026-12-03",
-      "list": "volume",
-      "pickClose": 461.9100036621094,
-      "curClose": 439.6400146484375,
-      "ret": -4.8,
-      "tradingDays": 8,
-      "stillListed": false
-    },
-    {
-      "ticker": "BF-B",
-      "name": "Brown–Forman",
-      "pickedAt": "2026-12-03",
-      "list": "volume",
-      "pickClose": 29.610000610351562,
-      "curClose": 28.020000457763672,
-      "ret": -5.4,
-      "tradingDays": 8,
+      "curClose": 1236.030029296875,
+      "ret": 1.4,
+      "tradingDays": 9,
       "stillListed": false
     },
     {
@@ -2648,9 +2503,119 @@
       "pickedAt": "2026-12-03",
       "list": "trend",
       "pickClose": 155.86000061035156,
-      "curClose": 146.94000244140625,
-      "ret": -5.7,
-      "tradingDays": 8,
+      "curClose": 156.16000366210938,
+      "ret": 0.2,
+      "tradingDays": 9,
+      "stillListed": false
+    },
+    {
+      "ticker": "ABNB",
+      "name": "Airbnb",
+      "pickedAt": "2026-12-03",
+      "list": "trend",
+      "pickClose": 182.17999267578125,
+      "curClose": 182.2100067138672,
+      "ret": 0,
+      "tradingDays": 9,
+      "stillListed": false
+    },
+    {
+      "ticker": "PG",
+      "name": "Procter & Gamble",
+      "pickedAt": "2026-12-03",
+      "list": "steady",
+      "pickClose": 175.14999389648438,
+      "curClose": 172.77999877929688,
+      "ret": -1.4,
+      "tradingDays": 9,
+      "stillListed": false
+    },
+    {
+      "ticker": "PANW",
+      "name": "Palo Alto Networks",
+      "pickedAt": "2026-12-03",
+      "list": "volume",
+      "pickClose": 461.9100036621094,
+      "curClose": 455.2699890136719,
+      "ret": -1.4,
+      "tradingDays": 9,
+      "stillListed": false
+    },
+    {
+      "ticker": "CLX",
+      "name": "Clorox",
+      "pickedAt": "2026-12-03",
+      "list": "supply",
+      "pickClose": 111.98999786376953,
+      "curClose": 109.2699966430664,
+      "ret": -2.4,
+      "tradingDays": 9,
+      "stillListed": false
+    },
+    {
+      "ticker": "IBM",
+      "name": "IBM",
+      "pickedAt": "2026-12-03",
+      "list": "volume",
+      "pickClose": 274.6700134277344,
+      "curClose": 267.7699890136719,
+      "ret": -2.5,
+      "tradingDays": 9,
+      "stillListed": false
+    },
+    {
+      "ticker": "CHD",
+      "name": "Church & Dwight",
+      "pickedAt": "2026-12-03",
+      "list": "supply",
+      "pickClose": 113.4800033569336,
+      "curClose": 109.97000122070312,
+      "ret": -3.1,
+      "tradingDays": 9,
+      "stillListed": false
+    },
+    {
+      "ticker": "MO",
+      "name": "Altria",
+      "pickedAt": "2026-12-03",
+      "list": "trend",
+      "pickClose": 77.12999725341797,
+      "curClose": 74.72000122070312,
+      "ret": -3.1,
+      "tradingDays": 9,
+      "stillListed": false
+    },
+    {
+      "ticker": "VLTO",
+      "name": "Veralto",
+      "pickedAt": "2026-12-03",
+      "list": "steady",
+      "pickClose": 119.73999786376953,
+      "curClose": 114.5999984741211,
+      "ret": -4.3,
+      "tradingDays": 9,
+      "stillListed": false
+    },
+    {
+      "ticker": "RTX",
+      "name": "RTX Corporation",
+      "pickedAt": "2026-12-03",
+      "list": "trend",
+      "pickClose": 205.49000549316406,
+      "curClose": 196.61000061035156,
+      "ret": -4.3,
+      "tradingDays": 9,
+      "stillListed": false
+    },
+    {
+      "ticker": "SO",
+      "name": "Southern Company",
+      "pickedAt": "2026-12-03",
+      "list": "supply",
+      "pickClose": 96.1500015258789,
+      "curClose": 90.73999786376953,
+      "ret": -5.6,
+      "tradingDays": 9,
       "stillListed": false
     },
     {
@@ -2659,20 +2624,20 @@
       "pickedAt": "2026-12-03",
       "list": "steady",
       "pickClose": 104.66999816894531,
-      "curClose": 98.13999938964844,
-      "ret": -6.2,
-      "tradingDays": 8,
+      "curClose": 98.70999908447266,
+      "ret": -5.7,
+      "tradingDays": 9,
       "stillListed": false
     },
     {
-      "ticker": "HST",
-      "name": "Host Hotels & Resorts",
+      "ticker": "BF-B",
+      "name": "Brown–Forman",
       "pickedAt": "2026-12-03",
-      "list": "trend",
-      "pickClose": 25.65999984741211,
-      "curClose": 24.020000457763672,
-      "ret": -6.4,
-      "tradingDays": 8,
+      "list": "volume",
+      "pickClose": 29.610000610351562,
+      "curClose": 27.610000610351562,
+      "ret": -6.8,
+      "tradingDays": 9,
       "stillListed": false
     },
     {
@@ -2681,9 +2646,42 @@
       "pickedAt": "2026-12-03",
       "list": "trend",
       "pickClose": 82.41000366210938,
-      "curClose": 77.12999725341797,
-      "ret": -6.4,
-      "tradingDays": 8,
+      "curClose": 76.69999694824219,
+      "ret": -6.9,
+      "tradingDays": 9,
+      "stillListed": false
+    },
+    {
+      "ticker": "NOC",
+      "name": "Northrop Grumman",
+      "pickedAt": "2026-12-03",
+      "list": "trend",
+      "pickClose": 585.6300048828125,
+      "curClose": 544.3599853515625,
+      "ret": -7,
+      "tradingDays": 9,
+      "stillListed": true
+    },
+    {
+      "ticker": "HST",
+      "name": "Host Hotels & Resorts",
+      "pickedAt": "2026-12-03",
+      "list": "trend",
+      "pickClose": 25.65999984741211,
+      "curClose": 23.670000076293945,
+      "ret": -7.8,
+      "tradingDays": 9,
+      "stillListed": false
+    },
+    {
+      "ticker": "CMG",
+      "name": "Chipotle Mexican Grill",
+      "pickedAt": "2026-12-03",
+      "list": "supply",
+      "pickClose": 38.599998474121094,
+      "curClose": 35.459999084472656,
+      "ret": -8.1,
+      "tradingDays": 9,
       "stillListed": false
     },
     {
@@ -2692,10 +2690,10 @@
       "pickedAt": "2026-12-03",
       "list": "trend",
       "pickClose": 35.7400016784668,
-      "curClose": 32.310001373291016,
-      "ret": -9.6,
-      "tradingDays": 8,
-      "stillListed": true
+      "curClose": 32.43000030517578,
+      "ret": -9.3,
+      "tradingDays": 9,
+      "stillListed": false
     },
     {
       "ticker": "URI",
@@ -2703,20 +2701,9 @@
       "pickedAt": "2026-12-03",
       "list": "steady",
       "pickClose": 1169,
-      "curClose": 1026.1199951171875,
-      "ret": -12.2,
-      "tradingDays": 8,
-      "stillListed": false
-    },
-    {
-      "ticker": "FDXF",
-      "name": "FedEx Freight",
-      "pickedAt": "2026-12-03",
-      "list": "trend",
-      "pickClose": 133.0500030517578,
-      "curClose": 116.05000305175781,
-      "ret": -12.8,
-      "tradingDays": 8,
+      "curClose": 1035.3599853515625,
+      "ret": -11.4,
+      "tradingDays": 9,
       "stillListed": false
     },
     {
@@ -2725,8 +2712,41 @@
       "pickedAt": "2026-12-03",
       "list": "volume",
       "pickClose": 271.6199951171875,
-      "curClose": 231.75,
-      "ret": -14.7,
+      "curClose": 235.1300048828125,
+      "ret": -13.4,
+      "tradingDays": 9,
+      "stillListed": false
+    },
+    {
+      "ticker": "FDXF",
+      "name": "FedEx Freight",
+      "pickedAt": "2026-12-03",
+      "list": "trend",
+      "pickClose": 133.0500030517578,
+      "curClose": 115.08999633789062,
+      "ret": -13.5,
+      "tradingDays": 9,
+      "stillListed": false
+    },
+    {
+      "ticker": "MRVL",
+      "name": "Marvell Technology",
+      "pickedAt": "2026-12-04",
+      "list": "supply",
+      "pickClose": 151.91000366210938,
+      "curClose": 159.14999389648438,
+      "ret": 4.8,
+      "tradingDays": 8,
+      "stillListed": false
+    },
+    {
+      "ticker": "AKAM",
+      "name": "Akamai Technologies",
+      "pickedAt": "2026-12-04",
+      "list": "supply",
+      "pickClose": 108.81999969482422,
+      "curClose": 110.3499984741211,
+      "ret": 1.4,
       "tradingDays": 8,
       "stillListed": false
     },
@@ -2736,31 +2756,9 @@
       "pickedAt": "2026-12-04",
       "list": "trend",
       "pickClose": 37.369998931884766,
-      "curClose": 36.900001525878906,
-      "ret": -1.3,
-      "tradingDays": 7,
-      "stillListed": false
-    },
-    {
-      "ticker": "VZ",
-      "name": "Verizon",
-      "pickedAt": "2026-12-04",
-      "list": "trend",
-      "pickClose": 48.45000076293945,
-      "curClose": 47.79999923706055,
-      "ret": -1.3,
-      "tradingDays": 7,
-      "stillListed": false
-    },
-    {
-      "ticker": "MRVL",
-      "name": "Marvell Technology",
-      "pickedAt": "2026-12-04",
-      "list": "supply",
-      "pickClose": 151.91000366210938,
-      "curClose": 149.16000366210938,
-      "ret": -1.8,
-      "tradingDays": 7,
+      "curClose": 37.060001373291016,
+      "ret": -0.8,
+      "tradingDays": 8,
       "stillListed": false
     },
     {
@@ -2769,10 +2767,21 @@
       "pickedAt": "2026-12-04",
       "list": "trend",
       "pickClose": 429.6099853515625,
-      "curClose": 417.0299987792969,
-      "ret": -2.9,
-      "tradingDays": 7,
+      "curClose": 425.8900146484375,
+      "ret": -0.9,
+      "tradingDays": 8,
       "stillListed": false
+    },
+    {
+      "ticker": "VZ",
+      "name": "Verizon",
+      "pickedAt": "2026-12-04",
+      "list": "trend",
+      "pickClose": 48.45000076293945,
+      "curClose": 47.83000183105469,
+      "ret": -1.3,
+      "tradingDays": 8,
+      "stillListed": true
     },
     {
       "ticker": "VTR",
@@ -2780,9 +2789,20 @@
       "pickedAt": "2026-12-04",
       "list": "trend",
       "pickClose": 90.73999786376953,
-      "curClose": 87.83999633789062,
-      "ret": -3.2,
-      "tradingDays": 7,
+      "curClose": 88.30999755859375,
+      "ret": -2.7,
+      "tradingDays": 8,
+      "stillListed": false
+    },
+    {
+      "ticker": "CPAY",
+      "name": "Corpay",
+      "pickedAt": "2026-12-04",
+      "list": "supply",
+      "pickClose": 465.6300048828125,
+      "curClose": 450.0199890136719,
+      "ret": -3.4,
+      "tradingDays": 8,
       "stillListed": false
     },
     {
@@ -2791,53 +2811,9 @@
       "pickedAt": "2026-12-04",
       "list": "trend",
       "pickClose": 377.1099853515625,
-      "curClose": 363.6499938964844,
-      "ret": -3.6,
-      "tradingDays": 7,
-      "stillListed": false
-    },
-    {
-      "ticker": "STZ",
-      "name": "Constellation Brands",
-      "pickedAt": "2026-12-04",
-      "list": "trend",
-      "pickClose": 147.30999755859375,
-      "curClose": 140.75,
-      "ret": -4.5,
-      "tradingDays": 7,
-      "stillListed": false
-    },
-    {
-      "ticker": "KMB",
-      "name": "Kimberly-Clark",
-      "pickedAt": "2026-12-04",
-      "list": "trend",
-      "pickClose": 109.7699966430664,
-      "curClose": 103.66000366210938,
-      "ret": -5.6,
-      "tradingDays": 7,
-      "stillListed": false
-    },
-    {
-      "ticker": "GWW",
-      "name": "W. W. Grainger",
-      "pickedAt": "2026-12-04",
-      "list": "trend",
-      "pickClose": 1480.6400146484375,
-      "curClose": 1393.1600341796875,
-      "ret": -5.9,
-      "tradingDays": 7,
-      "stillListed": false
-    },
-    {
-      "ticker": "ED",
-      "name": "Consolidated Edison",
-      "pickedAt": "2026-12-04",
-      "list": "trend",
-      "pickClose": 121.69000244140625,
-      "curClose": 114.51000213623047,
-      "ret": -5.9,
-      "tradingDays": 7,
+      "curClose": 358.9800109863281,
+      "ret": -4.8,
+      "tradingDays": 8,
       "stillListed": false
     },
     {
@@ -2846,9 +2822,53 @@
       "pickedAt": "2026-12-04",
       "list": "trend",
       "pickClose": 216.61000061035156,
-      "curClose": 201.22000122070312,
-      "ret": -7.1,
-      "tradingDays": 7,
+      "curClose": 204.1699981689453,
+      "ret": -5.7,
+      "tradingDays": 8,
+      "stillListed": false
+    },
+    {
+      "ticker": "GWW",
+      "name": "W. W. Grainger",
+      "pickedAt": "2026-12-04",
+      "list": "trend",
+      "pickClose": 1480.6400146484375,
+      "curClose": 1393.5400390625,
+      "ret": -5.9,
+      "tradingDays": 8,
+      "stillListed": false
+    },
+    {
+      "ticker": "STZ",
+      "name": "Constellation Brands",
+      "pickedAt": "2026-12-04",
+      "list": "trend",
+      "pickClose": 147.30999755859375,
+      "curClose": 137.9199981689453,
+      "ret": -6.4,
+      "tradingDays": 8,
+      "stillListed": false
+    },
+    {
+      "ticker": "ED",
+      "name": "Consolidated Edison",
+      "pickedAt": "2026-12-04",
+      "list": "trend",
+      "pickClose": 121.69000244140625,
+      "curClose": 113.52999877929688,
+      "ret": -6.7,
+      "tradingDays": 8,
+      "stillListed": false
+    },
+    {
+      "ticker": "KMB",
+      "name": "Kimberly-Clark",
+      "pickedAt": "2026-12-04",
+      "list": "trend",
+      "pickClose": 109.7699966430664,
+      "curClose": 102.37999725341797,
+      "ret": -6.7,
+      "tradingDays": 8,
       "stillListed": false
     },
     {
@@ -2857,31 +2877,9 @@
       "pickedAt": "2026-12-04",
       "list": "trend",
       "pickClose": 109.97000122070312,
-      "curClose": 100.0199966430664,
-      "ret": -9,
-      "tradingDays": 7,
-      "stillListed": true
-    },
-    {
-      "ticker": "ROP",
-      "name": "Roper Technologies",
-      "pickedAt": "2026-12-04",
-      "list": "trend",
-      "pickClose": 492.57000732421875,
-      "curClose": 446.6099853515625,
-      "ret": -9.3,
-      "tradingDays": 7,
-      "stillListed": false
-    },
-    {
-      "ticker": "ACN",
-      "name": "Accenture",
-      "pickedAt": "2026-12-04",
-      "list": "trend",
-      "pickClose": 256.6300048828125,
-      "curClose": 227.77999877929688,
-      "ret": -11.2,
-      "tradingDays": 7,
+      "curClose": 101.06999969482422,
+      "ret": -8.1,
+      "tradingDays": 8,
       "stillListed": false
     },
     {
@@ -2890,46 +2888,244 @@
       "pickedAt": "2026-12-04",
       "list": "trend",
       "pickClose": 332.05999755859375,
-      "curClose": 291.32000732421875,
-      "ret": -12.3,
+      "curClose": 302.510009765625,
+      "ret": -8.9,
+      "tradingDays": 8,
+      "stillListed": true
+    },
+    {
+      "ticker": "ROP",
+      "name": "Roper Technologies",
+      "pickedAt": "2026-12-04",
+      "list": "trend",
+      "pickClose": 492.57000732421875,
+      "curClose": 445.3500061035156,
+      "ret": -9.6,
+      "tradingDays": 8,
+      "stillListed": false
+    },
+    {
+      "ticker": "ACN",
+      "name": "Accenture",
+      "pickedAt": "2026-12-04",
+      "list": "trend",
+      "pickClose": 256.6300048828125,
+      "curClose": 220.89999389648438,
+      "ret": -13.9,
+      "tradingDays": 8,
+      "stillListed": false
+    },
+    {
+      "ticker": "STX",
+      "name": "Seagate Technology",
+      "pickedAt": "2026-12-07",
+      "list": "supply",
+      "pickClose": 509.6300048828125,
+      "curClose": 567.5599975585938,
+      "ret": 11.4,
       "tradingDays": 7,
+      "stillListed": false
+    },
+    {
+      "ticker": "CSCO",
+      "name": "Cisco",
+      "pickedAt": "2026-12-07",
+      "list": "supply",
+      "pickClose": 110.63999938964844,
+      "curClose": 120.1500015258789,
+      "ret": 8.6,
+      "tradingDays": 7,
+      "stillListed": true
+    },
+    {
+      "ticker": "REGN",
+      "name": "Regeneron Pharmaceuticals",
+      "pickedAt": "2026-12-07",
+      "list": "supply",
+      "pickClose": 1035.22998046875,
+      "curClose": 1022.52001953125,
+      "ret": -1.2,
+      "tradingDays": 7,
+      "stillListed": false
+    },
+    {
+      "ticker": "TMO",
+      "name": "Thermo Fisher Scientific",
+      "pickedAt": "2026-12-07",
+      "list": "trend",
+      "pickClose": 709.3400268554688,
+      "curClose": 698.4500122070312,
+      "ret": -1.5,
+      "tradingDays": 7,
+      "stillListed": false
+    },
+    {
+      "ticker": "SPGI",
+      "name": "S&P Global",
+      "pickedAt": "2026-12-07",
+      "list": "trend",
+      "pickClose": 475.3299865722656,
+      "curClose": 448.2200012207031,
+      "ret": -5.7,
+      "tradingDays": 7,
+      "stillListed": false
+    },
+    {
+      "ticker": "MKC",
+      "name": "McCormick & Company",
+      "pickedAt": "2026-12-07",
+      "list": "trend",
+      "pickClose": 49.72999954223633,
+      "curClose": 46.90999984741211,
+      "ret": -5.7,
+      "tradingDays": 7,
+      "stillListed": false
+    },
+    {
+      "ticker": "LLY",
+      "name": "Lilly (Eli)",
+      "pickedAt": "2026-12-07",
+      "list": "trend",
+      "pickClose": 1428.5400390625,
+      "curClose": 1331.1099853515625,
+      "ret": -6.8,
+      "tradingDays": 7,
+      "stillListed": false
+    },
+    {
+      "ticker": "COST",
+      "name": "Costco",
+      "pickedAt": "2026-12-07",
+      "list": "trend",
+      "pickClose": 1096.72998046875,
+      "curClose": 1013.510009765625,
+      "ret": -7.6,
+      "tradingDays": 7,
+      "stillListed": false
+    },
+    {
+      "ticker": "SN",
+      "name": "SharkNinja",
+      "pickedAt": "2026-12-07",
+      "list": "steady",
+      "pickClose": 264.2300109863281,
+      "curClose": 242.64999389648438,
+      "ret": -8.2,
+      "tradingDays": 7,
+      "stillListed": true
+    },
+    {
+      "ticker": "NUE",
+      "name": "Nucor",
+      "pickedAt": "2026-12-07",
+      "list": "trend",
+      "pickClose": 266.55999755859375,
+      "curClose": 243.66000366210938,
+      "ret": -8.6,
+      "tradingDays": 7,
+      "stillListed": false
+    },
+    {
+      "ticker": "IP",
+      "name": "International Paper",
+      "pickedAt": "2026-12-07",
+      "list": "volume",
+      "pickClose": 32.04999923706055,
+      "curClose": 29.15999984741211,
+      "ret": -9,
+      "tradingDays": 7,
+      "stillListed": false
+    },
+    {
+      "ticker": "SYY",
+      "name": "Sysco",
+      "pickedAt": "2026-12-07",
+      "list": "trend",
+      "pickClose": 83.22000122070312,
+      "curClose": 75.66999816894531,
+      "ret": -9.1,
+      "tradingDays": 7,
+      "stillListed": false
+    },
+    {
+      "ticker": "APP",
+      "name": "AppLovin",
+      "pickedAt": "2026-12-08",
+      "list": "volume",
+      "pickClose": 433.3800048828125,
+      "curClose": 448.2099914550781,
+      "ret": 3.4,
+      "tradingDays": 6,
+      "stillListed": false
+    },
+    {
+      "ticker": "GDDY",
+      "name": "GoDaddy",
+      "pickedAt": "2026-12-08",
+      "list": "volume",
+      "pickClose": 100.4000015258789,
+      "curClose": 101.61000061035156,
+      "ret": 1.2,
+      "tradingDays": 6,
+      "stillListed": false
+    },
+    {
+      "ticker": "CVNA",
+      "name": "Carvana",
+      "pickedAt": "2026-12-08",
+      "list": "trend",
+      "pickClose": 77.5,
+      "curClose": 76.73999786376953,
+      "ret": -1,
+      "tradingDays": 6,
+      "stillListed": false
+    },
+    {
+      "ticker": "AXON",
+      "name": "Axon Enterprise",
+      "pickedAt": "2026-12-08",
+      "list": "supply",
+      "pickClose": 397.4200134277344,
+      "curClose": 391.2799987792969,
+      "ret": -1.5,
+      "tradingDays": 6,
       "stillListed": false
     }
   ],
   "record": {
-    "samples": 492,
+    "samples": 497,
     "horizon": 5,
-    "avgReturn": -1.2,
-    "hitRate": 37,
-    "benchReturn": -0.7,
+    "avgReturn": -1.7,
+    "hitRate": 32,
+    "benchReturn": -1.4,
     "byList": {
       "supply": {
         "samples": 200,
         "horizon": 5,
-        "avgReturn": -0.9,
-        "hitRate": 39,
-        "benchReturn": -0.7
+        "avgReturn": -1.4,
+        "hitRate": 33,
+        "benchReturn": -1.4
       },
       "steady": {
-        "samples": 119,
+        "samples": 124,
         "horizon": 5,
-        "avgReturn": -0.7,
-        "hitRate": 42,
-        "benchReturn": -0.7
+        "avgReturn": -1,
+        "hitRate": 40,
+        "benchReturn": -1.4
       },
       "trend": {
         "samples": 199,
         "horizon": 5,
-        "avgReturn": -2,
-        "hitRate": 29,
-        "benchReturn": -0.7
+        "avgReturn": -2.7,
+        "hitRate": 23,
+        "benchReturn": -1.4
       },
       "volume": {
-        "samples": 57,
+        "samples": 61,
         "horizon": 5,
-        "avgReturn": -0.1,
-        "hitRate": 46,
-        "benchReturn": -0.9
+        "avgReturn": -0.7,
+        "hitRate": 43,
+        "benchReturn": -1.8
       }
     }
   }
